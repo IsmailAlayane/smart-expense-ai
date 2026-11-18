@@ -1,0 +1,30 @@
+{
+  "available": true,
+  "path": "expenses_features.csv",
+  "rows": 277,
+  "distinct_months": 5,
+  "start": "2021-11-21",
+  "end": "2022-03-02",
+  "currencies": [
+    "INR",
+    "USD"
+  ],
+  "missing_amount": 0,
+  "categories": [
+    "Allowance",
+    "Apparel",
+    "Beauty",
+    "Education",
+    "Food",
+    "Gift",
+    "Household",
+    "Other",
+    "Petty cash",
+    "Salary",
+    "Self-development",
+    "Social Life",
+    "Transportation"
+  ],
+  "license": "unknown \u2014 not used to train the user-facing model",
+  "used_for_user_forecast": false
+}

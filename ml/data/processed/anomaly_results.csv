@@ -1,0 +1,232 @@
+date,account,category,note,inr,income/expense,amount,currency,year,month,day,day_of_week,hour,is_weekend,is_expense,is_income,month_sin,month_cos,anomaly,anomaly_status
+2022-03-02 10:11:00,CUB - online payment,Food,Brownie,50.0,expense,50.0,INR,2022,3,2,2,10,0,1,0,1.0,6.123233995736766e-17,1,Normal
+2022-03-02 10:11:00,CUB - online payment,Other,To lended people,300.0,expense,300.0,INR,2022,3,2,2,10,0,1,0,1.0,6.123233995736766e-17,1,Normal
+2022-03-01 19:50:00,CUB - online payment,Food,Dinner,78.0,expense,78.0,INR,2022,3,1,1,19,0,1,0,1.0,6.123233995736766e-17,1,Normal
+2022-03-01 18:56:00,CUB - online payment,Transportation,Metro,30.0,expense,30.0,INR,2022,3,1,1,18,0,1,0,1.0,6.123233995736766e-17,1,Normal
+2022-03-01 18:22:00,CUB - online payment,Food,Snacks,67.0,expense,67.0,INR,2022,3,1,1,18,0,1,0,1.0,6.123233995736766e-17,1,Normal
+2022-02-28 11:56:00,CUB - online payment,Food,Pizza,339.15,expense,339.15,INR,2022,2,28,0,11,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-27 15:29:00,CUB - online payment,Food,Lunch,243.0,expense,243.0,INR,2022,2,27,6,15,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-26 20:16:00,CUB - online payment,Food,,25.0,expense,25.0,INR,2022,2,26,5,20,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-26 17:37:00,CUB - online payment,Other,To karthi,100.0,expense,100.0,INR,2022,2,26,5,17,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-26 16:01:00,CUB - online payment,Social Life,,1700.0,expense,1700.0,INR,2022,2,26,5,16,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-26 14:07:00,CUB - online payment,Food,Snacks,40.0,expense,40.0,INR,2022,2,26,5,14,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-26 01:39:00,CUB - online payment,Food,Tea lights,84.0,expense,84.0,INR,2022,2,26,5,1,1,1,0,0.8660254037844386,0.5000000000000001,-1,Unusual
+2022-02-25 12:08:00,CUB - online payment,Food,,33.0,expense,33.0,INR,2022,2,25,4,12,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-24 22:32:00,CUB - online payment,Household,,303.0,expense,303.0,INR,2022,2,24,3,22,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-24 22:21:00,CUB - online payment,Food,Creamstone,289.0,expense,289.0,INR,2022,2,24,3,22,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-24 19:15:00,CUB - online payment,Food,Tamen,324.7,expense,324.7,INR,2022,2,24,3,19,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-23 17:35:00,CUB - online payment,Apparel,Hoodie for gobi,399.0,expense,399.0,INR,2022,2,23,2,17,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-23 16:06:00,CUB - online payment,Food,Eggs,83.0,expense,83.0,INR,2022,2,23,2,16,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-23 12:38:00,CUB - online payment,Apparel,Earphone,399.0,expense,399.0,INR,2022,2,23,2,12,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-22 06:33:00,CUB - online payment,Transportation,Auto to laxmi mills,120.0,expense,120.0,INR,2022,2,22,1,6,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-21 22:15:00,CUB - online payment,Transportation,It better be worth it,1300.0,expense,1300.0,INR,2022,2,21,0,22,0,1,0,0.8660254037844386,0.5000000000000001,-1,Unusual
+2022-02-21 16:06:00,CUB - online payment,Transportation,Travel to koyambedu,138.0,expense,138.0,INR,2022,2,21,0,16,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-21 15:40:00,CUB - online payment,Household,Stuffs,336.0,expense,336.0,INR,2022,2,21,0,15,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-21 15:38:00,CUB - online payment,Transportation,Train cbe to chn,201.8,expense,201.8,INR,2022,2,21,0,15,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-20 15:24:00,CUB - online payment,Food,Lunch,200.0,expense,200.0,INR,2022,2,20,6,15,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-19 23:03:00,CUB - online payment,Food,Random stuff for drinks,111.0,expense,111.0,INR,2022,2,19,5,23,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-19 21:57:00,CUB - online payment,Food,Snacks,250.0,expense,250.0,INR,2022,2,19,5,21,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-19 21:35:00,CUB - online payment,Transportation,Bus ticket,1575.0,expense,1575.0,INR,2022,2,19,5,21,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-19 20:45:00,CUB - online payment,Transportation,Took from sbi,200.0,expense,200.0,INR,2022,2,19,5,20,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-19 20:45:00,CUB - online payment,Food,Ramen with gobi,380.0,expense,380.0,INR,2022,2,19,5,20,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-19 08:26:00,CUB - online payment,Transportation,Metro,60.0,expense,60.0,INR,2022,2,19,5,8,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-19 06:27:00,CUB - online payment,Other,To auto anna,50.0,expense,50.0,INR,2022,2,19,5,6,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-19 06:18:00,CUB - online payment,Transportation,To egmore,270.0,expense,270.0,INR,2022,2,19,5,6,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-18 23:01:00,CUB - online payment,Food,Kfc dinner,348.0,expense,348.0,INR,2022,2,18,4,23,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-17 13:11:00,CUB - online payment,Food,Lunch,80.0,expense,80.0,INR,2022,2,17,3,13,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-16 16:57:00,CUB - online payment,Food,Side dishes,165.0,expense,165.0,INR,2022,2,16,2,16,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-16 16:57:00,CUB - online payment,Food,Kfc,475.0,expense,475.0,INR,2022,2,16,2,16,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-13 21:54:00,CUB - online payment,Social Life,Games,100.0,expense,100.0,INR,2022,2,13,6,21,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-12 21:20:00,CUB - online payment,Food,Dinner with aravind and buddies,491.0,expense,491.0,INR,2022,2,12,5,21,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-12 16:04:00,CUB - online payment,Household,Mirror,70.0,expense,70.0,INR,2022,2,12,5,16,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-12 14:48:00,CUB - online payment,Food,Lunch,80.0,expense,80.0,INR,2022,2,12,5,14,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-11 22:41:00,CUB - online payment,Food,Dinner with aravind,373.0,expense,373.0,INR,2022,2,11,4,22,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-10 20:15:00,CUB - online payment,Food,Kfc dinner,641.0,expense,641.0,INR,2022,2,10,3,20,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-08 09:18:00,CUB - online payment,Household,Bean bag,2099.0,expense,2099.0,INR,2022,2,8,1,9,0,1,0,0.8660254037844386,0.5000000000000001,-1,Unusual
+2022-02-07 07:08:00,CUB - online payment,Transportation,Auto to Gobi's place,214.0,expense,214.0,INR,2022,2,7,0,7,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-06 18:32:00,CUB - online payment,Food,Cakepark,125.0,expense,125.0,INR,2022,2,6,6,18,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-06 17:53:00,CUB - online payment,Food,To kumara,150.0,expense,150.0,INR,2022,2,6,6,17,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-06 17:52:00,CUB - online payment,Transportation,To chennai,1000.0,expense,1000.0,INR,2022,2,6,6,17,1,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-06 16:40:00,CUB - online payment,Other,To gobi,1500.0,expense,1500.0,INR,2022,2,6,6,16,1,1,0,0.8660254037844386,0.5000000000000001,-1,Unusual
+2022-02-04 20:28:00,CUB - online payment,Food,Shawarma,80.0,expense,80.0,INR,2022,2,4,4,20,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-03 14:53:00,CUB - online payment,Food,Good soup,50.0,expense,50.0,INR,2022,2,3,3,14,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-03 08:59:00,CUB - online payment,Other,To gowdham,150.0,expense,150.0,INR,2022,2,3,3,8,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-02-02 20:15:00,CUB - online payment,Food,Parotta,120.0,expense,120.0,INR,2022,2,2,2,20,0,1,0,0.8660254037844386,0.5000000000000001,1,Normal
+2022-01-31 08:44:00,CUB - online payment,Transportation,Vnr to apk,50.0,expense,50.0,INR,2022,1,31,0,8,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-31 08:27:00,CUB - online payment,Other,To vicky,200.0,expense,200.0,INR,2022,1,31,0,8,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-31 08:26:00,CUB - online payment,Transportation,To ksr station,153.0,expense,153.0,INR,2022,1,31,0,8,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-30 19:17:00,CUB - online payment,Food,Dinner,155.0,expense,155.0,INR,2022,1,30,6,19,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-30 19:01:00,CUB - online payment,Food,Cycle gap,120.0,expense,120.0,INR,2022,1,30,6,19,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-30 12:28:00,CUB - online payment,Food,Brunch,105.0,expense,105.0,INR,2022,1,30,6,12,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-29 21:56:00,CUB - online payment,Transportation,Rapido to pg,44.0,expense,44.0,INR,2022,1,29,5,21,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-29 14:44:00,CUB - online payment,Other,Sent to barath,100.0,expense,100.0,INR,2022,1,29,5,14,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-28 21:58:00,CUB - online payment,Food,Banana,10.0,expense,10.0,INR,2022,1,28,4,21,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-28 14:23:00,CUB - online payment,Food,Lunch with company,138.0,expense,138.0,INR,2022,1,28,4,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-27 21:25:00,CUB - online payment,Transportation,Rapido to pg,43.0,expense,43.0,INR,2022,1,27,3,21,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-27 13:41:00,CUB - online payment,Other,To vicky,300.0,expense,300.0,INR,2022,1,27,3,13,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-27 13:41:00,CUB - online payment,Other,To vishnu,100.0,expense,100.0,INR,2022,1,27,3,13,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-27 13:39:00,CUB - online payment,Food,Zinger box meal,279.0,expense,279.0,INR,2022,1,27,3,13,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-26 17:45:00,CUB - online payment,Food,Snacks,115.0,expense,115.0,INR,2022,1,26,2,17,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-26 16:52:00,CUB - online payment,Food,Paani poori,25.0,expense,25.0,INR,2022,1,26,2,16,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-25 13:35:00,CUB - online payment,Food,Kfc date with myself,259.0,expense,259.0,INR,2022,1,25,1,13,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-25 10:23:00,CUB - online payment,Food,Lemon tea,18.0,expense,18.0,INR,2022,1,25,1,10,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-25 09:20:00,CUB - online payment,Transportation,Train to vnr,325.0,expense,325.0,INR,2022,1,25,1,9,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-24 20:17:00,CUB - online payment,Food,Snack,40.0,expense,40.0,INR,2022,1,24,0,20,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-24 14:08:00,CUB - online payment,Food,Lunch with company,133.0,expense,133.0,INR,2022,1,24,0,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-23 21:45:00,CUB - online payment,Food,Pepsi,40.0,expense,40.0,INR,2022,1,23,6,21,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-23 21:41:00,CUB - online payment,Food,Dinner,465.0,expense,465.0,INR,2022,1,23,6,21,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-23 21:29:00,CUB - online payment,Food,Sent to vicky,300.0,expense,300.0,INR,2022,1,23,6,21,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-23 21:29:00,CUB - online payment,Food,Lunch,302.0,expense,302.0,INR,2022,1,23,6,21,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-23 21:27:00,CUB - online payment,Food,Snacks with preethi and azar,176.0,expense,176.0,INR,2022,1,23,6,21,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-23 21:27:00,CUB - online payment,Social Life,Badminton,200.0,expense,200.0,INR,2022,1,23,6,21,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-21 14:22:00,CUB - online payment,Food,Lunch with company,188.0,expense,188.0,INR,2022,1,21,4,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-21 11:47:00,CUB - online payment,Food,Snacks,37.0,expense,37.0,INR,2022,1,21,4,11,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-19 14:27:00,CUB - online payment,Food,Lunch + chocolate for preethi,171.0,expense,171.0,INR,2022,1,19,2,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-18 20:54:00,CUB - online payment,Food,Dinner,301.15,expense,301.15,INR,2022,1,18,1,20,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-18 17:10:00,CUB - online payment,Food,Snack with preethi,59.0,expense,59.0,INR,2022,1,18,1,17,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-18 13:51:00,CUB - online payment,Food,Lunch with company,148.0,expense,148.0,INR,2022,1,18,1,13,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-18 12:59:00,CUB - online payment,Other,To kumara,200.0,expense,200.0,INR,2022,1,18,1,12,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-17 18:31:00,CUB - online payment,Food,Eve snack,100.0,expense,100.0,INR,2022,1,17,0,18,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-15 21:17:00,CUB - online payment,Transportation,Bus to Bangalore,1365.0,expense,1365.0,INR,2022,1,15,5,21,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-15 21:16:00,CUB - online payment,Food,Snacks,70.0,expense,70.0,INR,2022,1,15,5,21,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-14 16:54:00,CUB - online payment,Food,Lunch pongal,1530.0,expense,1530.0,INR,2022,1,14,4,16,0,1,0,0.49999999999999994,0.8660254037844387,-1,Unusual
+2022-01-13 20:46:00,CUB - online payment,Food,Dinner,66.0,expense,66.0,INR,2022,1,13,3,20,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-13 17:47:00,CUB - online payment,Transportation,Rapido to pg,43.0,expense,43.0,INR,2022,1,13,3,17,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-12 22:44:00,CUB - online payment,Other,Recharge by gowdham,479.0,expense,479.0,INR,2022,1,12,2,22,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-12 13:25:00,CUB - online payment,Food,Pizza,301.75,expense,301.75,INR,2022,1,12,2,13,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-11 14:07:00,CUB - online payment,Food,Lunch with not preethi,135.5,expense,135.5,INR,2022,1,11,1,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-10 14:04:00,CUB - online payment,Food,Friday snacks with preethi gang,106.0,expense,106.0,INR,2022,1,10,0,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-08 13:45:00,CUB - online payment,Food,Lunch with gowdham,535.3,expense,535.3,INR,2022,1,8,5,13,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-08 13:38:00,CUB - online payment,Household,Rent,4580.0,expense,4580.0,INR,2022,1,8,5,13,1,1,0,0.49999999999999994,0.8660254037844387,-1,Unusual
+2022-01-07 13:51:00,CUB - online payment,Food,Coffee + biscuit,15.0,expense,15.0,INR,2022,1,7,4,13,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-06 20:58:00,CUB - online payment,Food,Ketch up,20.0,expense,20.0,INR,2022,1,6,3,20,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-06 20:13:00,CUB - online payment,Food,Dinner with roommate,877.81,expense,877.81,INR,2022,1,6,3,20,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-06 14:22:00,CUB - online payment,Food,Bingo,10.0,expense,10.0,INR,2022,1,6,3,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-06 11:48:00,CUB - online payment,Transportation,Rapido to pg,42.0,expense,42.0,INR,2022,1,6,3,11,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-05 20:23:00,CUB - online payment,Food,McDonald's with company,211.0,expense,211.0,INR,2022,1,5,2,20,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-05 14:46:00,CUB - online payment,Other,Lended money returned to vishnu,40.0,expense,40.0,INR,2022,1,5,2,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-05 14:42:00,CUB - online payment,Other,Lended money returned to kumara,30.0,expense,30.0,INR,2022,1,5,2,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-05 14:42:00,CUB - online payment,Food,Jan 2nd with shakur and barath,354.0,expense,354.0,INR,2022,1,5,2,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-05 14:39:00,CUB - online payment,Other,To gobi 1st 1/4th,500.0,expense,500.0,INR,2022,1,5,2,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-05 14:37:00,CUB - online payment,Other,To abijith and to vicky lend money returned,500.0,expense,500.0,INR,2022,1,5,2,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-05 14:35:00,CUB - online payment,Transportation,Refund for bus ticket,60.0,expense,60.0,INR,2022,1,5,2,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-05 14:30:00,CUB - online payment,Food,Lunch with company,388.0,expense,388.0,INR,2022,1,5,2,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-04 22:11:00,CUB - online payment,Education,Arrear and reval fee,1400.0,expense,1400.0,INR,2022,1,4,1,22,0,1,0,0.49999999999999994,0.8660254037844387,-1,Unusual
+2022-01-04 13:53:00,CUB - online payment,Food,Lunch with company,106.0,expense,106.0,INR,2022,1,4,1,13,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-04 08:01:00,CUB - online payment,Other,To vicky,80.0,expense,80.0,INR,2022,1,4,1,8,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-04 07:58:00,CUB - online payment,Food,Sent to preethi,107.0,expense,107.0,INR,2022,1,4,1,7,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-03 22:15:00,CUB - online payment,Food,Dairy milk,10.0,expense,10.0,INR,2022,1,3,0,22,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-03 14:31:00,CUB - online payment,Food,Lunch unlimited nv,300.0,expense,300.0,INR,2022,1,3,0,14,0,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-02 20:33:00,CUB - online payment,Other,Tablet to gowdham,8.0,expense,8.0,INR,2022,1,2,6,20,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-02 20:32:00,CUB - online payment,Food,Dinner with barath,200.0,expense,200.0,INR,2022,1,2,6,20,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-02 14:16:00,CUB - online payment,Transportation,Train to vnr,725.0,expense,725.0,INR,2022,1,2,6,14,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2022-01-01 21:46:00,CUB - online payment,Food,Snacks,85.0,expense,85.0,INR,2022,1,1,5,21,1,1,0,0.49999999999999994,0.8660254037844387,1,Normal
+2021-12-30 14:10:00,CUB - online payment,Food,To barath,20.0,expense,20.0,INR,2021,12,30,3,14,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-30 13:56:00,CUB - online payment,Transportation,Pg to office,43.0,expense,43.0,INR,2021,12,30,3,13,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-30 12:43:00,CUB - online payment,Food,Horlicks + kolakattai,25.0,expense,25.0,INR,2021,12,30,3,12,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-30 12:38:00,CUB - online payment,Transportation,Bommasandra to pg,199.0,expense,199.0,INR,2021,12,30,3,12,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-30 11:45:00,CUB - online payment,Food,Water,20.0,expense,20.0,INR,2021,12,30,3,11,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-30 11:45:00,CUB - online payment,Transportation,Rapido + toll,286.0,expense,286.0,INR,2021,12,30,3,11,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-28 13:42:00,CUB - online payment,Food,Coffee and thattai,14.0,expense,14.0,INR,2021,12,28,1,13,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-27 13:45:00,CUB - online payment,Food,Lunch with barath,115.0,expense,115.0,INR,2021,12,27,0,13,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-27 12:33:00,CUB - online payment,Food,Coconut water with stu,50.0,expense,50.0,INR,2021,12,27,0,12,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-25 22:53:00,CUB - online payment,Food,Dinner with barath,504.0,expense,504.0,INR,2021,12,25,5,22,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-25 20:46:00,CUB - online payment,Transportation,Cab,306.0,expense,306.0,INR,2021,12,25,5,20,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-25 19:50:00,CUB - online payment,Self-development,Books,400.0,expense,400.0,INR,2021,12,25,5,19,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-25 17:01:00,CUB - online payment,Food,Corn,30.0,expense,30.0,INR,2021,12,25,5,17,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-25 15:35:00,CUB - online payment,Food,Water,30.0,expense,30.0,INR,2021,12,25,5,15,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-25 13:32:00,CUB - online payment,Food,Milk with bharath,40.0,expense,40.0,INR,2021,12,25,5,13,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-24 21:49:00,CUB - online payment,Social Life,Beer,150.0,expense,150.0,INR,2021,12,24,4,21,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-24 14:35:00,CUB - online payment,Food,Lunch with company,262.0,expense,262.0,INR,2021,12,24,4,14,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-23 16:31:00,CUB - online payment,Food,Lemon tea with company,15.0,expense,15.0,INR,2021,12,23,3,16,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-23 13:51:00,CUB - online payment,Food,Puffs and coffee,32.0,expense,32.0,INR,2021,12,23,3,13,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-21 20:53:00,CUB - online payment,Food,Dinner with barath,239.0,expense,239.0,INR,2021,12,21,1,20,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-21 14:02:00,CUB - online payment,Food,Puffs,25.0,expense,25.0,INR,2021,12,21,1,14,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-21 11:43:00,CUB - online payment,Food,Bun,18.0,expense,18.0,INR,2021,12,21,1,11,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-20 19:23:00,CUB - online payment,Food,Milk with bharath,80.0,expense,80.0,INR,2021,12,20,0,19,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-20 19:22:00,CUB - online payment,Transportation,Taxi,80.0,expense,80.0,INR,2021,12,20,0,19,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-20 16:55:00,CUB - online payment,Food,Snacks,20.0,expense,20.0,INR,2021,12,20,0,16,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-20 15:29:00,CUB - online payment,Food,Water,20.0,expense,20.0,INR,2021,12,20,0,15,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-20 13:35:00,CUB - online payment,Food,Lunch with barath,85.0,expense,85.0,INR,2021,12,20,0,13,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-20 09:46:00,CUB - online payment,Food,Milk with bharath,40.0,expense,40.0,INR,2021,12,20,0,9,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-19 15:51:00,CUB - online payment,Other,To siva,100.0,expense,100.0,INR,2021,12,19,6,15,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-18 21:01:00,CUB - online payment,Other,To kumara,100.0,expense,100.0,INR,2021,12,18,5,21,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-18 21:01:00,CUB - online payment,Other,To abijith,200.0,expense,200.0,INR,2021,12,18,5,21,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-18 21:00:00,CUB - online payment,Food,To rahul,113.0,expense,113.0,INR,2021,12,18,5,21,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-18 19:51:00,CUB - online payment,Social Life,Spiderman,363.72,expense,363.72,INR,2021,12,18,5,19,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-18 14:19:00,CUB - online payment,Food,Lunch,160.0,expense,160.0,INR,2021,12,18,5,14,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-17 18:54:00,CUB - online payment,Food,Milk with bharath,70.0,expense,70.0,INR,2021,12,17,4,18,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-17 14:45:00,CUB - online payment,Food,Lunch with company,110.0,expense,110.0,INR,2021,12,17,4,14,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-17 08:35:00,CUB - online payment,Other,Gave to gowdham,50.0,expense,50.0,INR,2021,12,17,4,8,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-16 18:44:00,CUB - online payment,Food,Egg,30.0,expense,30.0,INR,2021,12,16,3,18,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-16 18:35:00,CUB - online payment,Food,Panipoori,20.0,expense,20.0,INR,2021,12,16,3,18,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-16 13:38:00,CUB - online payment,Food,Lunch,30.0,expense,30.0,INR,2021,12,16,3,13,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-16 10:42:00,CUB - online payment,Food,Milk with bharath,110.0,expense,110.0,INR,2021,12,16,3,10,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-14 23:54:00,CUB - online payment,Food,Lunch,40.0,expense,40.0,INR,2021,12,14,1,23,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-14 21:21:00,CUB - online payment,Food,Snacks,75.0,expense,75.0,INR,2021,12,14,1,21,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-14 21:03:00,CUB - online payment,Food,Panipoori,80.0,expense,80.0,INR,2021,12,14,1,21,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-14 15:18:00,CUB - online payment,Food,Snacks,74.0,expense,74.0,INR,2021,12,14,1,15,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-14 10:33:00,CUB - online payment,Food,Milk with bharath,65.0,expense,65.0,INR,2021,12,14,1,10,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-12 21:47:00,CUB - online payment,Food,Milk with bharath,25.0,expense,25.0,INR,2021,12,12,6,21,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-10 21:38:00,CUB - online payment,Food,Shopping,241.0,expense,241.0,INR,2021,12,10,4,21,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-10 20:55:00,CUB - online payment,Food,Momos,195.0,expense,195.0,INR,2021,12,10,4,20,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-09 20:03:00,CUB - online payment,Food,Snack with bharath,40.0,expense,40.0,INR,2021,12,9,3,20,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-09 14:01:00,CUB - online payment,Food,Lunch with company,280.0,expense,280.0,INR,2021,12,9,3,14,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-09 09:56:00,CUB - online payment,Food,Milk with bharath,25.0,expense,25.0,INR,2021,12,9,3,9,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-09 08:47:00,CUB - online payment,Food,Breakfast with stu,110.0,expense,110.0,INR,2021,12,9,3,8,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-08 14:15:00,CUB - online payment,Food,Lunch with stu,100.0,expense,100.0,INR,2021,12,8,2,14,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-08 14:15:00,Cash,Food,5 star,1120.72,expense,15.0,USD,2021,12,8,2,14,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-08 07:17:00,CUB - online payment,Food,Milk,10.0,expense,10.0,INR,2021,12,8,2,7,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-07 09:54:00,CUB - online payment,Food,Milk with bharath,25.0,expense,25.0,INR,2021,12,7,1,9,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-07 07:59:00,CUB - online payment,Food,Horlicks,15.0,expense,15.0,INR,2021,12,7,1,7,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-06 21:59:00,CUB - online payment,Food,Milk with bharath,25.0,expense,25.0,INR,2021,12,6,0,21,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-06 20:07:00,CUB - online payment,Apparel,Shoe,500.0,expense,500.0,INR,2021,12,6,0,20,0,1,0,-2.4492935982947064e-16,1.0,-1,Unusual
+2021-12-06 19:57:00,CUB - online payment,Apparel,Cap,140.0,expense,140.0,INR,2021,12,6,0,19,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-06 14:08:00,CUB - online payment,Food,Lunch with stu,150.0,expense,150.0,INR,2021,12,6,0,14,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-05 19:45:00,CUB - online payment,Food,Milk with bharath,25.0,expense,25.0,INR,2021,12,5,6,19,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-05 18:41:00,CUB - online payment,Apparel,Full hand and a hoodie,1800.0,expense,1800.0,INR,2021,12,5,6,18,1,1,0,-2.4492935982947064e-16,1.0,-1,Unusual
+2021-12-05 12:23:00,CUB - online payment,Household,Rent,4800.0,expense,4800.0,INR,2021,12,5,6,12,1,1,0,-2.4492935982947064e-16,1.0,-1,Unusual
+2021-12-04 21:05:00,CUB - online payment,Food,Dinner,324.0,expense,324.0,INR,2021,12,4,5,21,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-04 20:20:00,CUB - online payment,Food,Snack,65.0,expense,65.0,INR,2021,12,4,5,20,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-04 13:54:00,CUB - online payment,Other,For company,30.0,expense,30.0,INR,2021,12,4,5,13,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-04 10:13:00,CUB - online payment,Food,Breakfast,200.0,expense,200.0,INR,2021,12,4,5,10,1,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-03 21:59:00,CUB - online payment,Food,Milk with bharath,25.0,expense,25.0,INR,2021,12,3,4,21,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-03 21:59:00,CUB - online payment,Apparel,Belt,130.0,expense,130.0,INR,2021,12,3,4,21,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-03 21:28:00,CUB - online payment,Apparel,Mask,20.0,expense,20.0,INR,2021,12,3,4,21,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-03 21:28:00,CUB - online payment,Food,Snack,40.0,expense,40.0,INR,2021,12,3,4,21,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-02 20:07:00,CUB - online payment,Food,Ice cream,504.0,expense,504.0,INR,2021,12,2,3,20,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-02 19:48:00,CUB - online payment,Food,Vadapaav,75.0,expense,75.0,INR,2021,12,2,3,19,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-01 19:57:00,CUB - online payment,Beauty,Showergel,196.0,expense,196.0,INR,2021,12,1,2,19,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-12-01 14:00:00,CUB - online payment,Food,Lunch with company,160.0,expense,160.0,INR,2021,12,1,2,14,0,1,0,-2.4492935982947064e-16,1.0,1,Normal
+2021-11-30 14:24:00,CUB - online payment,Gift,Bharath birthday,115.0,expense,115.0,INR,2021,11,30,1,14,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-30 14:17:00,CUB - online payment,Food,Lunch with company,128.0,expense,128.0,INR,2021,11,30,1,14,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-30 10:11:00,CUB - online payment,Food,Breakfast,70.0,expense,70.0,INR,2021,11,30,1,10,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-29 20:47:00,CUB - online payment,Food,Lunch with company,40.0,expense,40.0,INR,2021,11,29,0,20,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-29 20:47:00,CUB - online payment,Food,Dinner,50.0,expense,50.0,INR,2021,11,29,0,20,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-29 20:09:00,CUB - online payment,Food,Panipoori,40.0,expense,40.0,INR,2021,11,29,0,20,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-29 09:29:00,CUB - online payment,Food,Breakfast,40.0,expense,40.0,INR,2021,11,29,0,9,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-28 19:59:00,CUB - online payment,Food,Snack,94.0,expense,94.0,INR,2021,11,28,6,19,1,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-28 13:10:00,CUB - online payment,Food,Zomato,269.4,expense,269.4,INR,2021,11,28,6,13,1,1,0,-0.5000000000000004,0.8660254037844384,-1,Unusual
+2021-11-27 23:14:00,CUB - online payment,Food,Dinner with gowdham,120.0,expense,120.0,INR,2021,11,27,5,23,1,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-27 22:34:00,CUB - online payment,Food,Dinner with gowdham,130.0,expense,130.0,INR,2021,11,27,5,22,1,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-27 18:41:00,CUB - online payment,Transportation,Rapido,35.0,expense,35.0,INR,2021,11,27,5,18,1,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-27 13:46:00,CUB - online payment,Food,Lunch with company,75.0,expense,75.0,INR,2021,11,27,5,13,1,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-27 09:33:00,CUB - online payment,Food,Breakfast,30.0,expense,30.0,INR,2021,11,27,5,9,1,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-26 21:56:00,CUB - online payment,Food,Beer,150.0,expense,150.0,INR,2021,11,26,4,21,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-26 20:57:00,CUB - online payment,Food,Snack,102.0,expense,102.0,INR,2021,11,26,4,20,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-26 20:15:00,CUB - online payment,Food,Panipoori,40.0,expense,40.0,INR,2021,11,26,4,20,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-26 14:14:00,CUB - online payment,Food,Lunch with company,150.0,expense,150.0,INR,2021,11,26,4,14,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-26 09:22:00,CUB - online payment,Food,Breakfast,60.0,expense,60.0,INR,2021,11,26,4,9,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-25 20:27:00,CUB - online payment,Food,Lunch with company,145.0,expense,145.0,INR,2021,11,25,3,20,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-25 20:27:00,CUB - online payment,Transportation,Rapido,58.0,expense,58.0,INR,2021,11,25,3,20,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-25 20:27:00,CUB - online payment,Food,Dinner,95.0,expense,95.0,INR,2021,11,25,3,20,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-24 19:26:00,CUB - online payment,Food,Snack,15.0,expense,15.0,INR,2021,11,24,2,19,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-24 19:23:00,CUB - online payment,Food,Dinner,70.0,expense,70.0,INR,2021,11,24,2,19,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-24 19:06:00,CUB - online payment,Food,Panipoori,20.0,expense,20.0,INR,2021,11,24,2,19,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-24 19:06:00,CUB - online payment,Transportation,Rapido,58.0,expense,58.0,INR,2021,11,24,2,19,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-23 22:53:00,CUB - online payment,Transportation,Rapido,50.0,expense,50.0,INR,2021,11,23,1,22,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-23 22:53:00,CUB - online payment,Food,Dinner,179.0,expense,179.0,INR,2021,11,23,1,22,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-22 14:16:00,CUB - online payment,Food,Dinner,90.0,expense,90.0,INR,2021,11,22,0,14,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-22 14:16:00,CUB - online payment,Food,Lunch with company,97.0,expense,97.0,INR,2021,11,22,0,14,0,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-21 17:07:00,CUB - online payment,Transportation,Rapido,130.0,expense,130.0,INR,2021,11,21,6,17,1,1,0,-0.5000000000000004,0.8660254037844384,1,Normal
+2021-11-21 15:50:00,CUB - online payment,Food,Lunch,875.0,expense,875.0,INR,2021,11,21,6,15,1,1,0,-0.5000000000000004,0.8660254037844384,-1,Unusual

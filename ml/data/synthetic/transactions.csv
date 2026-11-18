@@ -1,0 +1,829 @@
+transaction_id,user_id,transaction_date,amount,transaction_type,category,description,currency,source,period,recurring,injected_anomaly
+1,etudiant,2024-01-01,2534.86,income,Salaire,Salaire,MAD,synthetic,2024-01,0,0
+2,etudiant,2024-01-03,700,expense,Logement,Loyer,MAD,synthetic,2024-01,1,0
+3,etudiant,2024-01-13,472.31,expense,Alimentation,Courses du mois,MAD,synthetic,2024-01,0,0
+4,etudiant,2024-01-14,170.33,expense,Transport,Transports du mois,MAD,synthetic,2024-01,0,0
+5,etudiant,2024-01-15,111.37,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-01,0,0
+6,etudiant,2024-02-01,2559.12,income,Salaire,Salaire,MAD,synthetic,2024-02,0,0
+7,etudiant,2024-02-03,700,expense,Logement,Loyer,MAD,synthetic,2024-02,1,0
+8,etudiant,2024-02-18,597.76,expense,Alimentation,Courses du mois,MAD,synthetic,2024-02,0,0
+9,etudiant,2024-02-19,209.21,expense,Transport,Transports du mois,MAD,synthetic,2024-02,0,0
+10,etudiant,2024-02-10,105.65,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-02,0,0
+11,etudiant,2024-03-01,2480.48,income,Salaire,Salaire,MAD,synthetic,2024-03,0,0
+12,etudiant,2024-03-03,700,expense,Logement,Loyer,MAD,synthetic,2024-03,1,0
+13,etudiant,2024-03-13,473.24,expense,Alimentation,Courses du mois,MAD,synthetic,2024-03,0,0
+14,etudiant,2024-03-14,166.77,expense,Transport,Transports du mois,MAD,synthetic,2024-03,0,0
+15,etudiant,2024-03-15,123.22,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-03,0,0
+16,etudiant,2024-04-01,2381.63,income,Salaire,Salaire,MAD,synthetic,2024-04,0,0
+17,etudiant,2024-04-03,700,expense,Logement,Loyer,MAD,synthetic,2024-04,1,0
+18,etudiant,2024-04-18,505.78,expense,Alimentation,Courses du mois,MAD,synthetic,2024-04,0,0
+19,etudiant,2024-04-19,193.94,expense,Transport,Transports du mois,MAD,synthetic,2024-04,0,0
+20,etudiant,2024-04-10,124.89,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-04,0,0
+21,etudiant,2024-05-01,2430.11,income,Salaire,Salaire,MAD,synthetic,2024-05,0,0
+22,etudiant,2024-05-03,700,expense,Logement,Loyer,MAD,synthetic,2024-05,1,0
+23,etudiant,2024-05-13,580.93,expense,Alimentation,Courses du mois,MAD,synthetic,2024-05,0,0
+24,etudiant,2024-05-14,203.99,expense,Transport,Transports du mois,MAD,synthetic,2024-05,0,0
+25,etudiant,2024-05-15,102.27,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-05,0,0
+26,etudiant,2024-06-01,2576.45,income,Salaire,Salaire,MAD,synthetic,2024-06,0,0
+27,etudiant,2024-06-03,700,expense,Logement,Loyer,MAD,synthetic,2024-06,1,0
+28,etudiant,2024-06-18,601.89,expense,Alimentation,Courses du mois,MAD,synthetic,2024-06,0,0
+29,etudiant,2024-06-19,174.44,expense,Transport,Transports du mois,MAD,synthetic,2024-06,0,0
+30,etudiant,2024-06-10,108.53,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-06,0,0
+31,etudiant,2024-07-01,2614.3,income,Salaire,Salaire,MAD,synthetic,2024-07,0,0
+32,etudiant,2024-07-03,700,expense,Logement,Loyer,MAD,synthetic,2024-07,1,0
+33,etudiant,2024-07-13,532.29,expense,Alimentation,Courses du mois,MAD,synthetic,2024-07,0,0
+34,etudiant,2024-07-14,158.84,expense,Transport,Transports du mois,MAD,synthetic,2024-07,0,0
+35,etudiant,2024-07-15,106.06,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-07,0,0
+36,etudiant,2024-08-01,2586.87,income,Salaire,Salaire,MAD,synthetic,2024-08,0,0
+37,etudiant,2024-08-03,700,expense,Logement,Loyer,MAD,synthetic,2024-08,1,0
+38,etudiant,2024-08-18,583.72,expense,Alimentation,Courses du mois,MAD,synthetic,2024-08,0,0
+39,etudiant,2024-08-19,203.85,expense,Transport,Transports du mois,MAD,synthetic,2024-08,0,0
+40,etudiant,2024-08-10,132.65,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-08,0,0
+41,etudiant,2024-09-01,2509.06,income,Salaire,Salaire,MAD,synthetic,2024-09,0,0
+42,etudiant,2024-09-03,700,expense,Logement,Loyer,MAD,synthetic,2024-09,1,0
+43,etudiant,2024-09-13,654.82,expense,Alimentation,Courses du mois,MAD,synthetic,2024-09,0,0
+44,etudiant,2024-09-14,176.85,expense,Transport,Transports du mois,MAD,synthetic,2024-09,0,0
+45,etudiant,2024-09-15,125.19,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-09,0,0
+46,etudiant,2024-10-01,2582.35,income,Salaire,Salaire,MAD,synthetic,2024-10,0,0
+47,etudiant,2024-10-03,700,expense,Logement,Loyer,MAD,synthetic,2024-10,1,0
+48,etudiant,2024-10-18,586.57,expense,Alimentation,Courses du mois,MAD,synthetic,2024-10,0,0
+49,etudiant,2024-10-19,207.29,expense,Transport,Transports du mois,MAD,synthetic,2024-10,0,0
+50,etudiant,2024-10-10,126.25,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-10,0,0
+51,etudiant,2024-11-01,2551.14,income,Salaire,Salaire,MAD,synthetic,2024-11,0,0
+52,etudiant,2024-11-03,700,expense,Logement,Loyer,MAD,synthetic,2024-11,1,0
+53,etudiant,2024-11-13,476.32,expense,Alimentation,Courses du mois,MAD,synthetic,2024-11,0,0
+54,etudiant,2024-11-14,167.36,expense,Transport,Transports du mois,MAD,synthetic,2024-11,0,0
+55,etudiant,2024-11-15,114.15,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-11,0,0
+56,etudiant,2024-12-01,2394.95,income,Salaire,Salaire,MAD,synthetic,2024-12,0,0
+57,etudiant,2024-12-03,700,expense,Logement,Loyer,MAD,synthetic,2024-12,1,0
+58,etudiant,2024-12-18,512.31,expense,Alimentation,Courses du mois,MAD,synthetic,2024-12,0,0
+59,etudiant,2024-12-19,159.36,expense,Transport,Transports du mois,MAD,synthetic,2024-12,0,0
+60,etudiant,2024-12-10,113.67,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-12,0,0
+61,etudiant,2025-01-01,2533.92,income,Salaire,Salaire,MAD,synthetic,2025-01,0,0
+62,etudiant,2025-01-03,700,expense,Logement,Loyer,MAD,synthetic,2025-01,1,0
+63,etudiant,2025-01-13,537.73,expense,Alimentation,Courses du mois,MAD,synthetic,2025-01,0,0
+64,etudiant,2025-01-14,176.32,expense,Transport,Transports du mois,MAD,synthetic,2025-01,0,0
+65,etudiant,2025-01-15,110.8,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-01,0,0
+66,etudiant,2025-02-01,2441.74,income,Salaire,Salaire,MAD,synthetic,2025-02,0,0
+67,etudiant,2025-02-03,700,expense,Logement,Loyer,MAD,synthetic,2025-02,1,0
+68,etudiant,2025-02-18,647.81,expense,Alimentation,Courses du mois,MAD,synthetic,2025-02,0,0
+69,etudiant,2025-02-19,193.83,expense,Transport,Transports du mois,MAD,synthetic,2025-02,0,0
+70,etudiant,2025-02-10,127.58,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-02,0,0
+71,etudiant,2025-03-01,2417.78,income,Salaire,Salaire,MAD,synthetic,2025-03,0,0
+72,etudiant,2025-03-03,700,expense,Logement,Loyer,MAD,synthetic,2025-03,1,0
+73,etudiant,2025-03-13,607.86,expense,Alimentation,Courses du mois,MAD,synthetic,2025-03,0,0
+74,etudiant,2025-03-14,163.29,expense,Transport,Transports du mois,MAD,synthetic,2025-03,0,0
+75,etudiant,2025-03-15,117.94,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-03,0,0
+76,etudiant,2025-04-01,2622.38,income,Salaire,Salaire,MAD,synthetic,2025-04,0,0
+77,etudiant,2025-04-03,700,expense,Logement,Loyer,MAD,synthetic,2025-04,1,0
+78,etudiant,2025-04-18,590.7,expense,Alimentation,Courses du mois,MAD,synthetic,2025-04,0,0
+79,etudiant,2025-04-19,188.09,expense,Transport,Transports du mois,MAD,synthetic,2025-04,0,0
+80,etudiant,2025-04-10,130.75,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-04,0,0
+81,etudiant,2025-05-01,2585.71,income,Salaire,Salaire,MAD,synthetic,2025-05,0,0
+82,etudiant,2025-05-03,700,expense,Logement,Loyer,MAD,synthetic,2025-05,1,0
+83,etudiant,2025-05-13,616.88,expense,Alimentation,Courses du mois,MAD,synthetic,2025-05,0,0
+84,etudiant,2025-05-14,167.43,expense,Transport,Transports du mois,MAD,synthetic,2025-05,0,0
+85,etudiant,2025-05-15,103.35,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-05,0,0
+86,etudiant,2025-06-01,2453.86,income,Salaire,Salaire,MAD,synthetic,2025-06,0,0
+87,etudiant,2025-06-03,700,expense,Logement,Loyer,MAD,synthetic,2025-06,1,0
+88,etudiant,2025-06-18,519.04,expense,Alimentation,Courses du mois,MAD,synthetic,2025-06,0,0
+89,etudiant,2025-06-19,166.29,expense,Transport,Transports du mois,MAD,synthetic,2025-06,0,0
+90,etudiant,2025-06-10,141.6,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-06,0,0
+91,salarie,2024-01-01,8301.09,income,Salaire,Salaire,MAD,synthetic,2024-01,0,0
+92,salarie,2024-01-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-01,1,0
+93,salarie,2024-01-13,1152.16,expense,Alimentation,Courses du mois,MAD,synthetic,2024-01,0,0
+94,salarie,2024-01-14,431.76,expense,Transport,Transports du mois,MAD,synthetic,2024-01,0,0
+95,salarie,2024-01-15,494.24,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-01,0,0
+96,salarie,2024-01-16,409.53,expense,Factures,Factures du mois,MAD,synthetic,2024-01,0,0
+97,salarie,2024-02-01,7967.08,income,Salaire,Salaire,MAD,synthetic,2024-02,0,0
+98,salarie,2024-02-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-02,1,0
+99,salarie,2024-02-19,1131.25,expense,Alimentation,Courses du mois,MAD,synthetic,2024-02,0,0
+100,salarie,2024-02-10,374.53,expense,Transport,Transports du mois,MAD,synthetic,2024-02,0,0
+101,salarie,2024-02-11,523.24,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-02,0,0
+102,salarie,2024-02-12,329.69,expense,Factures,Factures du mois,MAD,synthetic,2024-02,0,0
+103,salarie,2024-03-01,8067.67,income,Salaire,Salaire,MAD,synthetic,2024-03,0,0
+104,salarie,2024-03-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-03,1,0
+105,salarie,2024-03-15,1397.09,expense,Alimentation,Courses du mois,MAD,synthetic,2024-03,0,0
+106,salarie,2024-03-16,395.92,expense,Transport,Transports du mois,MAD,synthetic,2024-03,0,0
+107,salarie,2024-03-17,463.38,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-03,0,0
+108,salarie,2024-03-18,419.7,expense,Factures,Factures du mois,MAD,synthetic,2024-03,0,0
+109,salarie,2024-04-01,8007.62,income,Salaire,Salaire,MAD,synthetic,2024-04,0,0
+110,salarie,2024-04-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-04,1,0
+111,salarie,2024-04-11,1058.18,expense,Alimentation,Courses du mois,MAD,synthetic,2024-04,0,0
+112,salarie,2024-04-12,346.6,expense,Transport,Transports du mois,MAD,synthetic,2024-04,0,0
+113,salarie,2024-04-13,444.19,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-04,0,0
+114,salarie,2024-04-14,374.36,expense,Factures,Factures du mois,MAD,synthetic,2024-04,0,0
+115,salarie,2024-05-01,8233.66,income,Salaire,Salaire,MAD,synthetic,2024-05,0,0
+116,salarie,2024-05-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-05,1,0
+117,salarie,2024-05-17,1197.31,expense,Alimentation,Courses du mois,MAD,synthetic,2024-05,0,0
+118,salarie,2024-05-18,348.89,expense,Transport,Transports du mois,MAD,synthetic,2024-05,0,0
+119,salarie,2024-05-19,491.78,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-05,0,0
+120,salarie,2024-05-10,419.52,expense,Factures,Factures du mois,MAD,synthetic,2024-05,0,0
+121,salarie,2024-06-01,8023.29,income,Salaire,Salaire,MAD,synthetic,2024-06,0,0
+122,salarie,2024-06-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-06,1,0
+123,salarie,2024-06-13,1427.85,expense,Alimentation,Courses du mois,MAD,synthetic,2024-06,0,0
+124,salarie,2024-06-14,460.51,expense,Transport,Transports du mois,MAD,synthetic,2024-06,0,0
+125,salarie,2024-06-15,427.01,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-06,0,0
+126,salarie,2024-06-16,385.79,expense,Factures,Factures du mois,MAD,synthetic,2024-06,0,0
+127,salarie,2024-07-01,8145.37,income,Salaire,Salaire,MAD,synthetic,2024-07,0,0
+128,salarie,2024-07-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-07,1,0
+129,salarie,2024-07-19,1245.53,expense,Alimentation,Courses du mois,MAD,synthetic,2024-07,0,0
+130,salarie,2024-07-10,377.36,expense,Transport,Transports du mois,MAD,synthetic,2024-07,0,0
+131,salarie,2024-07-11,537.17,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-07,0,0
+132,salarie,2024-07-12,311.17,expense,Factures,Factures du mois,MAD,synthetic,2024-07,0,0
+133,salarie,2024-08-01,7947.81,income,Salaire,Salaire,MAD,synthetic,2024-08,0,0
+134,salarie,2024-08-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-08,1,0
+135,salarie,2024-08-15,1210.56,expense,Alimentation,Courses du mois,MAD,synthetic,2024-08,0,0
+136,salarie,2024-08-16,473.53,expense,Transport,Transports du mois,MAD,synthetic,2024-08,0,0
+137,salarie,2024-08-17,578.27,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-08,0,0
+138,salarie,2024-08-18,329.77,expense,Factures,Factures du mois,MAD,synthetic,2024-08,0,0
+139,salarie,2024-09-01,8000.47,income,Salaire,Salaire,MAD,synthetic,2024-09,0,0
+140,salarie,2024-09-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-09,1,0
+141,salarie,2024-09-11,1095.03,expense,Alimentation,Courses du mois,MAD,synthetic,2024-09,0,0
+142,salarie,2024-09-12,467.77,expense,Transport,Transports du mois,MAD,synthetic,2024-09,0,0
+143,salarie,2024-09-13,577.34,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-09,0,0
+144,salarie,2024-09-14,334.06,expense,Factures,Factures du mois,MAD,synthetic,2024-09,0,0
+145,salarie,2024-10-01,8111.16,income,Salaire,Salaire,MAD,synthetic,2024-10,0,0
+146,salarie,2024-10-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-10,1,0
+147,salarie,2024-10-17,1275.77,expense,Alimentation,Courses du mois,MAD,synthetic,2024-10,0,0
+148,salarie,2024-10-18,361.4,expense,Transport,Transports du mois,MAD,synthetic,2024-10,0,0
+149,salarie,2024-10-19,558.44,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-10,0,0
+150,salarie,2024-10-10,363.57,expense,Factures,Factures du mois,MAD,synthetic,2024-10,0,0
+151,salarie,2024-11-01,8222.9,income,Salaire,Salaire,MAD,synthetic,2024-11,0,0
+152,salarie,2024-11-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-11,1,0
+153,salarie,2024-11-13,1242.75,expense,Alimentation,Courses du mois,MAD,synthetic,2024-11,0,0
+154,salarie,2024-11-14,340.08,expense,Transport,Transports du mois,MAD,synthetic,2024-11,0,0
+155,salarie,2024-11-15,481.73,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-11,0,0
+156,salarie,2024-11-16,299.89,expense,Factures,Factures du mois,MAD,synthetic,2024-11,0,0
+157,salarie,2024-12-01,8343.28,income,Salaire,Salaire,MAD,synthetic,2024-12,0,0
+158,salarie,2024-12-03,3000,expense,Logement,Loyer,MAD,synthetic,2024-12,1,0
+159,salarie,2024-12-19,1389.06,expense,Alimentation,Courses du mois,MAD,synthetic,2024-12,0,0
+160,salarie,2024-12-10,456.43,expense,Transport,Transports du mois,MAD,synthetic,2024-12,0,0
+161,salarie,2024-12-11,478.81,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-12,0,0
+162,salarie,2024-12-12,304.6,expense,Factures,Factures du mois,MAD,synthetic,2024-12,0,0
+163,salarie,2025-01-01,8302.41,income,Salaire,Salaire,MAD,synthetic,2025-01,0,0
+164,salarie,2025-01-03,3000,expense,Logement,Loyer,MAD,synthetic,2025-01,1,0
+165,salarie,2025-01-15,1417.72,expense,Alimentation,Courses du mois,MAD,synthetic,2025-01,0,0
+166,salarie,2025-01-16,351.99,expense,Transport,Transports du mois,MAD,synthetic,2025-01,0,0
+167,salarie,2025-01-17,510.05,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-01,0,0
+168,salarie,2025-01-18,305.98,expense,Factures,Factures du mois,MAD,synthetic,2025-01,0,0
+169,salarie,2025-02-01,8208.48,income,Salaire,Salaire,MAD,synthetic,2025-02,0,0
+170,salarie,2025-02-03,3000,expense,Logement,Loyer,MAD,synthetic,2025-02,1,0
+171,salarie,2025-02-11,1341.65,expense,Alimentation,Courses du mois,MAD,synthetic,2025-02,0,0
+172,salarie,2025-02-12,357.97,expense,Transport,Transports du mois,MAD,synthetic,2025-02,0,0
+173,salarie,2025-02-13,508.17,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-02,0,0
+174,salarie,2025-02-14,364.85,expense,Factures,Factures du mois,MAD,synthetic,2025-02,0,0
+175,salarie,2025-03-01,7812.05,income,Salaire,Salaire,MAD,synthetic,2025-03,0,0
+176,salarie,2025-03-03,3000,expense,Logement,Loyer,MAD,synthetic,2025-03,1,0
+177,salarie,2025-03-17,1386.42,expense,Alimentation,Courses du mois,MAD,synthetic,2025-03,0,0
+178,salarie,2025-03-18,399.24,expense,Transport,Transports du mois,MAD,synthetic,2025-03,0,0
+179,salarie,2025-03-19,462.06,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-03,0,0
+180,salarie,2025-03-10,363.56,expense,Factures,Factures du mois,MAD,synthetic,2025-03,0,0
+181,salarie,2025-04-01,8183.94,income,Salaire,Salaire,MAD,synthetic,2025-04,0,0
+182,salarie,2025-04-03,3000,expense,Logement,Loyer,MAD,synthetic,2025-04,1,0
+183,salarie,2025-04-13,1104.48,expense,Alimentation,Courses du mois,MAD,synthetic,2025-04,0,0
+184,salarie,2025-04-14,383.64,expense,Transport,Transports du mois,MAD,synthetic,2025-04,0,0
+185,salarie,2025-04-15,599.15,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-04,0,0
+186,salarie,2025-04-16,377.11,expense,Factures,Factures du mois,MAD,synthetic,2025-04,0,0
+187,salarie,2025-05-01,7950.48,income,Salaire,Salaire,MAD,synthetic,2025-05,0,0
+188,salarie,2025-05-03,3000,expense,Logement,Loyer,MAD,synthetic,2025-05,1,0
+189,salarie,2025-05-19,1237.38,expense,Alimentation,Courses du mois,MAD,synthetic,2025-05,0,0
+190,salarie,2025-05-10,356.94,expense,Transport,Transports du mois,MAD,synthetic,2025-05,0,0
+191,salarie,2025-05-11,464.32,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-05,0,0
+192,salarie,2025-05-12,338.92,expense,Factures,Factures du mois,MAD,synthetic,2025-05,0,0
+193,salarie,2025-06-01,8070.65,income,Salaire,Salaire,MAD,synthetic,2025-06,0,0
+194,salarie,2025-06-03,3000,expense,Logement,Loyer,MAD,synthetic,2025-06,1,0
+195,salarie,2025-06-15,1116.65,expense,Alimentation,Courses du mois,MAD,synthetic,2025-06,0,0
+196,salarie,2025-06-16,370.83,expense,Transport,Transports du mois,MAD,synthetic,2025-06,0,0
+197,salarie,2025-06-17,437.42,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-06,0,0
+198,salarie,2025-06-18,374.81,expense,Factures,Factures du mois,MAD,synthetic,2025-06,0,0
+199,revenus_variables,2024-01-01,4861.56,income,Salaire,Salaire,MAD,synthetic,2024-01,0,0
+200,revenus_variables,2024-01-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-01,1,0
+201,revenus_variables,2024-01-11,1050.21,expense,Alimentation,Courses du mois,MAD,synthetic,2024-01,0,0
+202,revenus_variables,2024-01-12,345.26,expense,Transport,Transports du mois,MAD,synthetic,2024-01,0,0
+203,revenus_variables,2024-01-13,218.7,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-01,0,0
+204,revenus_variables,2024-02-01,4899.62,income,Salaire,Salaire,MAD,synthetic,2024-02,0,0
+205,revenus_variables,2024-02-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-02,1,0
+206,revenus_variables,2024-02-16,975.73,expense,Alimentation,Courses du mois,MAD,synthetic,2024-02,0,0
+207,revenus_variables,2024-02-17,277.49,expense,Transport,Transports du mois,MAD,synthetic,2024-02,0,0
+208,revenus_variables,2024-02-18,224.08,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-02,0,0
+209,revenus_variables,2024-03-01,7829.16,income,Salaire,Salaire,MAD,synthetic,2024-03,0,0
+210,revenus_variables,2024-03-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-03,1,0
+211,revenus_variables,2024-03-11,944.88,expense,Alimentation,Courses du mois,MAD,synthetic,2024-03,0,0
+212,revenus_variables,2024-03-12,304.63,expense,Transport,Transports du mois,MAD,synthetic,2024-03,0,0
+213,revenus_variables,2024-03-13,281.15,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-03,0,0
+214,revenus_variables,2024-04-01,7291.49,income,Salaire,Salaire,MAD,synthetic,2024-04,0,0
+215,revenus_variables,2024-04-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-04,1,0
+216,revenus_variables,2024-04-16,824.98,expense,Alimentation,Courses du mois,MAD,synthetic,2024-04,0,0
+217,revenus_variables,2024-04-17,265.18,expense,Transport,Transports du mois,MAD,synthetic,2024-04,0,0
+218,revenus_variables,2024-04-18,250.22,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-04,0,0
+219,revenus_variables,2024-05-01,5679.03,income,Salaire,Salaire,MAD,synthetic,2024-05,0,0
+220,revenus_variables,2024-05-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-05,1,0
+221,revenus_variables,2024-05-11,912.11,expense,Alimentation,Courses du mois,MAD,synthetic,2024-05,0,0
+222,revenus_variables,2024-05-12,331.55,expense,Transport,Transports du mois,MAD,synthetic,2024-05,0,0
+223,revenus_variables,2024-05-13,271.42,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-05,0,0
+224,revenus_variables,2024-06-01,8033.49,income,Salaire,Salaire,MAD,synthetic,2024-06,0,0
+225,revenus_variables,2024-06-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-06,1,0
+226,revenus_variables,2024-06-16,796.0,expense,Alimentation,Courses du mois,MAD,synthetic,2024-06,0,0
+227,revenus_variables,2024-06-17,297.28,expense,Transport,Transports du mois,MAD,synthetic,2024-06,0,0
+228,revenus_variables,2024-06-18,242.19,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-06,0,0
+229,revenus_variables,2024-07-01,7519.02,income,Salaire,Salaire,MAD,synthetic,2024-07,0,0
+230,revenus_variables,2024-07-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-07,1,0
+231,revenus_variables,2024-07-11,843.33,expense,Alimentation,Courses du mois,MAD,synthetic,2024-07,0,0
+232,revenus_variables,2024-07-12,274.97,expense,Transport,Transports du mois,MAD,synthetic,2024-07,0,0
+233,revenus_variables,2024-07-13,251.75,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-07,0,0
+234,revenus_variables,2024-08-01,5671.9,income,Salaire,Salaire,MAD,synthetic,2024-08,0,0
+235,revenus_variables,2024-08-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-08,1,0
+236,revenus_variables,2024-08-16,852.74,expense,Alimentation,Courses du mois,MAD,synthetic,2024-08,0,0
+237,revenus_variables,2024-08-17,281.23,expense,Transport,Transports du mois,MAD,synthetic,2024-08,0,0
+238,revenus_variables,2024-08-18,293.29,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-08,0,0
+239,revenus_variables,2024-09-01,5761.15,income,Salaire,Salaire,MAD,synthetic,2024-09,0,0
+240,revenus_variables,2024-09-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-09,1,0
+241,revenus_variables,2024-09-11,1036.32,expense,Alimentation,Courses du mois,MAD,synthetic,2024-09,0,0
+242,revenus_variables,2024-09-12,312.78,expense,Transport,Transports du mois,MAD,synthetic,2024-09,0,0
+243,revenus_variables,2024-09-13,216.93,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-09,0,0
+244,revenus_variables,2024-10-01,2400.0,income,Salaire,Salaire,MAD,synthetic,2024-10,0,0
+245,revenus_variables,2024-10-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-10,1,0
+246,revenus_variables,2024-10-16,1028.35,expense,Alimentation,Courses du mois,MAD,synthetic,2024-10,0,0
+247,revenus_variables,2024-10-17,356.74,expense,Transport,Transports du mois,MAD,synthetic,2024-10,0,0
+248,revenus_variables,2024-10-18,293.56,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-10,0,0
+249,revenus_variables,2024-11-01,7464.52,income,Salaire,Salaire,MAD,synthetic,2024-11,0,0
+250,revenus_variables,2024-11-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-11,1,0
+251,revenus_variables,2024-11-11,817.39,expense,Alimentation,Courses du mois,MAD,synthetic,2024-11,0,0
+252,revenus_variables,2024-11-12,305.99,expense,Transport,Transports du mois,MAD,synthetic,2024-11,0,0
+253,revenus_variables,2024-11-13,231.2,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-11,0,0
+254,revenus_variables,2024-12-01,5584.37,income,Salaire,Salaire,MAD,synthetic,2024-12,0,0
+255,revenus_variables,2024-12-03,2200,expense,Logement,Loyer,MAD,synthetic,2024-12,1,0
+256,revenus_variables,2024-12-16,783.47,expense,Alimentation,Courses du mois,MAD,synthetic,2024-12,0,0
+257,revenus_variables,2024-12-17,294.79,expense,Transport,Transports du mois,MAD,synthetic,2024-12,0,0
+258,revenus_variables,2024-12-18,298.71,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-12,0,0
+259,revenus_variables,2025-01-01,5013.85,income,Salaire,Salaire,MAD,synthetic,2025-01,0,0
+260,revenus_variables,2025-01-03,2200,expense,Logement,Loyer,MAD,synthetic,2025-01,1,0
+261,revenus_variables,2025-01-11,1011.98,expense,Alimentation,Courses du mois,MAD,synthetic,2025-01,0,0
+262,revenus_variables,2025-01-12,302.78,expense,Transport,Transports du mois,MAD,synthetic,2025-01,0,0
+263,revenus_variables,2025-01-13,249.51,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-01,0,0
+264,revenus_variables,2025-02-01,7920.73,income,Salaire,Salaire,MAD,synthetic,2025-02,0,0
+265,revenus_variables,2025-02-03,2200,expense,Logement,Loyer,MAD,synthetic,2025-02,1,0
+266,revenus_variables,2025-02-16,1078.56,expense,Alimentation,Courses du mois,MAD,synthetic,2025-02,0,0
+267,revenus_variables,2025-02-17,313.36,expense,Transport,Transports du mois,MAD,synthetic,2025-02,0,0
+268,revenus_variables,2025-02-18,275.36,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-02,0,0
+269,revenus_variables,2025-03-01,4550.15,income,Salaire,Salaire,MAD,synthetic,2025-03,0,0
+270,revenus_variables,2025-03-03,2200,expense,Logement,Loyer,MAD,synthetic,2025-03,1,0
+271,revenus_variables,2025-03-11,858.46,expense,Alimentation,Courses du mois,MAD,synthetic,2025-03,0,0
+272,revenus_variables,2025-03-12,356.71,expense,Transport,Transports du mois,MAD,synthetic,2025-03,0,0
+273,revenus_variables,2025-03-13,263.18,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-03,0,0
+274,revenus_variables,2025-04-01,6177.22,income,Salaire,Salaire,MAD,synthetic,2025-04,0,0
+275,revenus_variables,2025-04-03,2200,expense,Logement,Loyer,MAD,synthetic,2025-04,1,0
+276,revenus_variables,2025-04-16,1000.61,expense,Alimentation,Courses du mois,MAD,synthetic,2025-04,0,0
+277,revenus_variables,2025-04-17,261.0,expense,Transport,Transports du mois,MAD,synthetic,2025-04,0,0
+278,revenus_variables,2025-04-18,263.62,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-04,0,0
+279,revenus_variables,2025-05-01,6011.97,income,Salaire,Salaire,MAD,synthetic,2025-05,0,0
+280,revenus_variables,2025-05-03,2200,expense,Logement,Loyer,MAD,synthetic,2025-05,1,0
+281,revenus_variables,2025-05-11,1033.61,expense,Alimentation,Courses du mois,MAD,synthetic,2025-05,0,0
+282,revenus_variables,2025-05-12,271.53,expense,Transport,Transports du mois,MAD,synthetic,2025-05,0,0
+283,revenus_variables,2025-05-13,296.57,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-05,0,0
+284,revenus_variables,2025-06-01,4236.47,income,Salaire,Salaire,MAD,synthetic,2025-06,0,0
+285,revenus_variables,2025-06-03,2200,expense,Logement,Loyer,MAD,synthetic,2025-06,1,0
+286,revenus_variables,2025-06-16,823.53,expense,Alimentation,Courses du mois,MAD,synthetic,2025-06,0,0
+287,revenus_variables,2025-06-17,317.48,expense,Transport,Transports du mois,MAD,synthetic,2025-06,0,0
+288,revenus_variables,2025-06-18,271.58,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-06,0,0
+289,gros_loisirs,2024-01-01,8761.68,income,Salaire,Salaire,MAD,synthetic,2024-01,0,0
+290,gros_loisirs,2024-01-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-01,1,0
+291,gros_loisirs,2024-01-11,891.96,expense,Alimentation,Courses du mois,MAD,synthetic,2024-01,0,0
+292,gros_loisirs,2024-01-12,406.56,expense,Transport,Transports du mois,MAD,synthetic,2024-01,0,0
+293,gros_loisirs,2024-01-13,1310.65,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-01,0,0
+294,gros_loisirs,2024-02-01,9085.07,income,Salaire,Salaire,MAD,synthetic,2024-02,0,0
+295,gros_loisirs,2024-02-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-02,1,0
+296,gros_loisirs,2024-02-16,1066.78,expense,Alimentation,Courses du mois,MAD,synthetic,2024-02,0,0
+297,gros_loisirs,2024-02-17,348.86,expense,Transport,Transports du mois,MAD,synthetic,2024-02,0,0
+298,gros_loisirs,2024-02-18,1476.0,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-02,0,0
+299,gros_loisirs,2024-03-01,9020.5,income,Salaire,Salaire,MAD,synthetic,2024-03,0,0
+300,gros_loisirs,2024-03-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-03,1,0
+301,gros_loisirs,2024-03-11,1177.15,expense,Alimentation,Courses du mois,MAD,synthetic,2024-03,0,0
+302,gros_loisirs,2024-03-12,322.52,expense,Transport,Transports du mois,MAD,synthetic,2024-03,0,0
+303,gros_loisirs,2024-03-13,1540.93,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-03,0,0
+304,gros_loisirs,2024-04-01,8764.82,income,Salaire,Salaire,MAD,synthetic,2024-04,0,0
+305,gros_loisirs,2024-04-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-04,1,0
+306,gros_loisirs,2024-04-16,988.53,expense,Alimentation,Courses du mois,MAD,synthetic,2024-04,0,0
+307,gros_loisirs,2024-04-17,379.78,expense,Transport,Transports du mois,MAD,synthetic,2024-04,0,0
+308,gros_loisirs,2024-04-18,1337.0,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-04,0,0
+309,gros_loisirs,2024-05-01,8834.56,income,Salaire,Salaire,MAD,synthetic,2024-05,0,0
+310,gros_loisirs,2024-05-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-05,1,0
+311,gros_loisirs,2024-05-11,1113.15,expense,Alimentation,Courses du mois,MAD,synthetic,2024-05,0,0
+312,gros_loisirs,2024-05-12,306.39,expense,Transport,Transports du mois,MAD,synthetic,2024-05,0,0
+313,gros_loisirs,2024-05-13,1414.56,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-05,0,0
+314,gros_loisirs,2024-06-01,9448.61,income,Salaire,Salaire,MAD,synthetic,2024-06,0,0
+315,gros_loisirs,2024-06-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-06,1,0
+316,gros_loisirs,2024-06-16,1198.63,expense,Alimentation,Courses du mois,MAD,synthetic,2024-06,0,0
+317,gros_loisirs,2024-06-17,306.47,expense,Transport,Transports du mois,MAD,synthetic,2024-06,0,0
+318,gros_loisirs,2024-06-18,1294.45,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-06,0,0
+319,gros_loisirs,2024-07-01,8788.68,income,Salaire,Salaire,MAD,synthetic,2024-07,0,0
+320,gros_loisirs,2024-07-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-07,1,0
+321,gros_loisirs,2024-07-11,1176.64,expense,Alimentation,Courses du mois,MAD,synthetic,2024-07,0,0
+322,gros_loisirs,2024-07-12,405.41,expense,Transport,Transports du mois,MAD,synthetic,2024-07,0,0
+323,gros_loisirs,2024-07-13,1620.84,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-07,0,0
+324,gros_loisirs,2024-08-01,8882.57,income,Salaire,Salaire,MAD,synthetic,2024-08,0,0
+325,gros_loisirs,2024-08-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-08,1,0
+326,gros_loisirs,2024-08-16,905.21,expense,Alimentation,Courses du mois,MAD,synthetic,2024-08,0,0
+327,gros_loisirs,2024-08-17,399.63,expense,Transport,Transports du mois,MAD,synthetic,2024-08,0,0
+328,gros_loisirs,2024-08-18,1534.73,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-08,0,0
+329,gros_loisirs,2024-09-01,9100.51,income,Salaire,Salaire,MAD,synthetic,2024-09,0,0
+330,gros_loisirs,2024-09-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-09,1,0
+331,gros_loisirs,2024-09-11,1195.53,expense,Alimentation,Courses du mois,MAD,synthetic,2024-09,0,0
+332,gros_loisirs,2024-09-12,377.61,expense,Transport,Transports du mois,MAD,synthetic,2024-09,0,0
+333,gros_loisirs,2024-09-13,1193.83,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-09,0,0
+334,gros_loisirs,2024-10-01,9285.39,income,Salaire,Salaire,MAD,synthetic,2024-10,0,0
+335,gros_loisirs,2024-10-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-10,1,0
+336,gros_loisirs,2024-10-16,954.78,expense,Alimentation,Courses du mois,MAD,synthetic,2024-10,0,0
+337,gros_loisirs,2024-10-17,378.77,expense,Transport,Transports du mois,MAD,synthetic,2024-10,0,0
+338,gros_loisirs,2024-10-18,1650.08,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-10,0,0
+339,gros_loisirs,2024-11-01,8670.86,income,Salaire,Salaire,MAD,synthetic,2024-11,0,0
+340,gros_loisirs,2024-11-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-11,1,0
+341,gros_loisirs,2024-11-11,890.4,expense,Alimentation,Courses du mois,MAD,synthetic,2024-11,0,0
+342,gros_loisirs,2024-11-12,310.61,expense,Transport,Transports du mois,MAD,synthetic,2024-11,0,0
+343,gros_loisirs,2024-11-13,1461.08,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-11,0,0
+344,gros_loisirs,2024-12-01,8795.11,income,Salaire,Salaire,MAD,synthetic,2024-12,0,0
+345,gros_loisirs,2024-12-03,2800,expense,Logement,Loyer,MAD,synthetic,2024-12,1,0
+346,gros_loisirs,2024-12-16,1061.69,expense,Alimentation,Courses du mois,MAD,synthetic,2024-12,0,0
+347,gros_loisirs,2024-12-17,385.41,expense,Transport,Transports du mois,MAD,synthetic,2024-12,0,0
+348,gros_loisirs,2024-12-18,1289.76,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-12,0,0
+349,gros_loisirs,2025-01-01,9120.81,income,Salaire,Salaire,MAD,synthetic,2025-01,0,0
+350,gros_loisirs,2025-01-03,2800,expense,Logement,Loyer,MAD,synthetic,2025-01,1,0
+351,gros_loisirs,2025-01-11,942.39,expense,Alimentation,Courses du mois,MAD,synthetic,2025-01,0,0
+352,gros_loisirs,2025-01-12,357.35,expense,Transport,Transports du mois,MAD,synthetic,2025-01,0,0
+353,gros_loisirs,2025-01-13,4900.84,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-01,0,1
+354,gros_loisirs,2025-02-01,9311.49,income,Salaire,Salaire,MAD,synthetic,2025-02,0,0
+355,gros_loisirs,2025-02-03,2800,expense,Logement,Loyer,MAD,synthetic,2025-02,1,0
+356,gros_loisirs,2025-02-16,882.3,expense,Alimentation,Courses du mois,MAD,synthetic,2025-02,0,0
+357,gros_loisirs,2025-02-17,349.39,expense,Transport,Transports du mois,MAD,synthetic,2025-02,0,0
+358,gros_loisirs,2025-02-18,1325.57,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-02,0,0
+359,gros_loisirs,2025-03-01,8553.19,income,Salaire,Salaire,MAD,synthetic,2025-03,0,0
+360,gros_loisirs,2025-03-03,2800,expense,Logement,Loyer,MAD,synthetic,2025-03,1,0
+361,gros_loisirs,2025-03-11,1119.89,expense,Alimentation,Courses du mois,MAD,synthetic,2025-03,0,0
+362,gros_loisirs,2025-03-12,375.55,expense,Transport,Transports du mois,MAD,synthetic,2025-03,0,0
+363,gros_loisirs,2025-03-13,1318.36,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-03,0,0
+364,gros_loisirs,2025-04-01,9217.11,income,Salaire,Salaire,MAD,synthetic,2025-04,0,0
+365,gros_loisirs,2025-04-03,2800,expense,Logement,Loyer,MAD,synthetic,2025-04,1,0
+366,gros_loisirs,2025-04-16,1043.09,expense,Alimentation,Courses du mois,MAD,synthetic,2025-04,0,0
+367,gros_loisirs,2025-04-17,349.89,expense,Transport,Transports du mois,MAD,synthetic,2025-04,0,0
+368,gros_loisirs,2025-04-18,1194.74,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-04,0,0
+369,gros_loisirs,2025-05-01,8617.72,income,Salaire,Salaire,MAD,synthetic,2025-05,0,0
+370,gros_loisirs,2025-05-03,2800,expense,Logement,Loyer,MAD,synthetic,2025-05,1,0
+371,gros_loisirs,2025-05-11,1159.09,expense,Alimentation,Courses du mois,MAD,synthetic,2025-05,0,0
+372,gros_loisirs,2025-05-12,408.23,expense,Transport,Transports du mois,MAD,synthetic,2025-05,0,0
+373,gros_loisirs,2025-05-13,1457.34,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-05,0,0
+374,gros_loisirs,2025-06-01,9301.14,income,Salaire,Salaire,MAD,synthetic,2025-06,0,0
+375,gros_loisirs,2025-06-03,2800,expense,Logement,Loyer,MAD,synthetic,2025-06,1,0
+376,gros_loisirs,2025-06-16,1053.88,expense,Alimentation,Courses du mois,MAD,synthetic,2025-06,0,0
+377,gros_loisirs,2025-06-17,315.64,expense,Transport,Transports du mois,MAD,synthetic,2025-06,0,0
+378,gros_loisirs,2025-06-18,1252.45,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-06,0,0
+379,econome,2024-01-01,6865.78,income,Salaire,Salaire,MAD,synthetic,2024-01,0,0
+380,econome,2024-01-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-01,1,0
+381,econome,2024-01-11,815.25,expense,Alimentation,Courses du mois,MAD,synthetic,2024-01,0,0
+382,econome,2024-01-12,225.73,expense,Transport,Transports du mois,MAD,synthetic,2024-01,0,0
+383,econome,2024-01-13,92.1,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-01,0,0
+384,econome,2024-01-14,291.16,expense,Factures,Factures du mois,MAD,synthetic,2024-01,0,0
+385,econome,2024-02-01,6797.05,income,Salaire,Salaire,MAD,synthetic,2024-02,0,0
+386,econome,2024-02-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-02,1,0
+387,econome,2024-02-17,656.13,expense,Alimentation,Courses du mois,MAD,synthetic,2024-02,0,0
+388,econome,2024-02-18,177.2,expense,Transport,Transports du mois,MAD,synthetic,2024-02,0,0
+389,econome,2024-02-19,89.84,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-02,0,0
+390,econome,2024-02-10,289.86,expense,Factures,Factures du mois,MAD,synthetic,2024-02,0,0
+391,econome,2024-03-01,6934.46,income,Salaire,Salaire,MAD,synthetic,2024-03,0,0
+392,econome,2024-03-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-03,1,0
+393,econome,2024-03-13,747.06,expense,Alimentation,Courses du mois,MAD,synthetic,2024-03,0,0
+394,econome,2024-03-14,180.82,expense,Transport,Transports du mois,MAD,synthetic,2024-03,0,0
+395,econome,2024-03-15,94.04,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-03,0,0
+396,econome,2024-03-16,288.15,expense,Factures,Factures du mois,MAD,synthetic,2024-03,0,0
+397,econome,2024-04-01,7333.34,income,Salaire,Salaire,MAD,synthetic,2024-04,0,0
+398,econome,2024-04-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-04,1,0
+399,econome,2024-04-19,793.64,expense,Alimentation,Courses du mois,MAD,synthetic,2024-04,0,0
+400,econome,2024-04-10,231.7,expense,Transport,Transports du mois,MAD,synthetic,2024-04,0,0
+401,econome,2024-04-11,68.69,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-04,0,0
+402,econome,2024-04-12,276.95,expense,Factures,Factures du mois,MAD,synthetic,2024-04,0,0
+403,econome,2024-05-01,6882.53,income,Salaire,Salaire,MAD,synthetic,2024-05,0,0
+404,econome,2024-05-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-05,1,0
+405,econome,2024-05-15,823.05,expense,Alimentation,Courses du mois,MAD,synthetic,2024-05,0,0
+406,econome,2024-05-16,226.16,expense,Transport,Transports du mois,MAD,synthetic,2024-05,0,0
+407,econome,2024-05-17,92.19,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-05,0,0
+408,econome,2024-05-18,283.44,expense,Factures,Factures du mois,MAD,synthetic,2024-05,0,0
+409,econome,2024-06-01,6836.76,income,Salaire,Salaire,MAD,synthetic,2024-06,0,0
+410,econome,2024-06-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-06,1,0
+411,econome,2024-06-11,787.91,expense,Alimentation,Courses du mois,MAD,synthetic,2024-06,0,0
+412,econome,2024-06-12,177.57,expense,Transport,Transports du mois,MAD,synthetic,2024-06,0,0
+413,econome,2024-06-13,92.42,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-06,0,0
+414,econome,2024-06-14,287.63,expense,Factures,Factures du mois,MAD,synthetic,2024-06,0,0
+415,econome,2024-07-01,6805.7,income,Salaire,Salaire,MAD,synthetic,2024-07,0,0
+416,econome,2024-07-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-07,1,0
+417,econome,2024-07-17,795.06,expense,Alimentation,Courses du mois,MAD,synthetic,2024-07,0,0
+418,econome,2024-07-18,202.22,expense,Transport,Transports du mois,MAD,synthetic,2024-07,0,0
+419,econome,2024-07-19,76.55,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-07,0,0
+420,econome,2024-07-10,282.09,expense,Factures,Factures du mois,MAD,synthetic,2024-07,0,0
+421,econome,2024-08-01,6809.32,income,Salaire,Salaire,MAD,synthetic,2024-08,0,0
+422,econome,2024-08-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-08,1,0
+423,econome,2024-08-13,600.8,expense,Alimentation,Courses du mois,MAD,synthetic,2024-08,0,0
+424,econome,2024-08-14,183.52,expense,Transport,Transports du mois,MAD,synthetic,2024-08,0,0
+425,econome,2024-08-15,77.19,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-08,0,0
+426,econome,2024-08-16,288.13,expense,Factures,Factures du mois,MAD,synthetic,2024-08,0,0
+427,econome,2024-09-01,7326.82,income,Salaire,Salaire,MAD,synthetic,2024-09,0,0
+428,econome,2024-09-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-09,1,0
+429,econome,2024-09-19,663.39,expense,Alimentation,Courses du mois,MAD,synthetic,2024-09,0,0
+430,econome,2024-09-10,214.9,expense,Transport,Transports du mois,MAD,synthetic,2024-09,0,0
+431,econome,2024-09-11,79.19,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-09,0,0
+432,econome,2024-09-12,298.35,expense,Factures,Factures du mois,MAD,synthetic,2024-09,0,0
+433,econome,2024-10-01,7025.35,income,Salaire,Salaire,MAD,synthetic,2024-10,0,0
+434,econome,2024-10-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-10,1,0
+435,econome,2024-10-15,825.11,expense,Alimentation,Courses du mois,MAD,synthetic,2024-10,0,0
+436,econome,2024-10-16,178.07,expense,Transport,Transports du mois,MAD,synthetic,2024-10,0,0
+437,econome,2024-10-17,95.17,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-10,0,0
+438,econome,2024-10-18,228.12,expense,Factures,Factures du mois,MAD,synthetic,2024-10,0,0
+439,econome,2024-11-01,7323.77,income,Salaire,Salaire,MAD,synthetic,2024-11,0,0
+440,econome,2024-11-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-11,1,0
+441,econome,2024-11-11,660.04,expense,Alimentation,Courses du mois,MAD,synthetic,2024-11,0,0
+442,econome,2024-11-12,177.59,expense,Transport,Transports du mois,MAD,synthetic,2024-11,0,0
+443,econome,2024-11-13,80.17,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-11,0,0
+444,econome,2024-11-14,276.25,expense,Factures,Factures du mois,MAD,synthetic,2024-11,0,0
+445,econome,2024-12-01,6869.57,income,Salaire,Salaire,MAD,synthetic,2024-12,0,0
+446,econome,2024-12-03,2000,expense,Logement,Loyer,MAD,synthetic,2024-12,1,0
+447,econome,2024-12-17,743.52,expense,Alimentation,Courses du mois,MAD,synthetic,2024-12,0,0
+448,econome,2024-12-18,205.8,expense,Transport,Transports du mois,MAD,synthetic,2024-12,0,0
+449,econome,2024-12-19,78.79,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-12,0,0
+450,econome,2024-12-10,262.95,expense,Factures,Factures du mois,MAD,synthetic,2024-12,0,0
+451,econome,2025-01-01,6828.31,income,Salaire,Salaire,MAD,synthetic,2025-01,0,0
+452,econome,2025-01-03,2000,expense,Logement,Loyer,MAD,synthetic,2025-01,1,0
+453,econome,2025-01-13,768.65,expense,Alimentation,Courses du mois,MAD,synthetic,2025-01,0,0
+454,econome,2025-01-14,170.12,expense,Transport,Transports du mois,MAD,synthetic,2025-01,0,0
+455,econome,2025-01-15,93.92,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-01,0,0
+456,econome,2025-01-16,259.61,expense,Factures,Factures du mois,MAD,synthetic,2025-01,0,0
+457,econome,2025-02-01,7153.6,income,Salaire,Salaire,MAD,synthetic,2025-02,0,0
+458,econome,2025-02-03,2000,expense,Logement,Loyer,MAD,synthetic,2025-02,1,0
+459,econome,2025-02-19,776.78,expense,Alimentation,Courses du mois,MAD,synthetic,2025-02,0,0
+460,econome,2025-02-10,216.94,expense,Transport,Transports du mois,MAD,synthetic,2025-02,0,0
+461,econome,2025-02-11,78.2,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-02,0,0
+462,econome,2025-02-12,218.62,expense,Factures,Factures du mois,MAD,synthetic,2025-02,0,0
+463,econome,2025-03-01,7114.97,income,Salaire,Salaire,MAD,synthetic,2025-03,0,0
+464,econome,2025-03-03,2000,expense,Logement,Loyer,MAD,synthetic,2025-03,1,0
+465,econome,2025-03-15,675.9,expense,Alimentation,Courses du mois,MAD,synthetic,2025-03,0,0
+466,econome,2025-03-16,191.97,expense,Transport,Transports du mois,MAD,synthetic,2025-03,0,0
+467,econome,2025-03-17,91.74,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-03,0,0
+468,econome,2025-03-18,275.48,expense,Factures,Factures du mois,MAD,synthetic,2025-03,0,0
+469,econome,2025-04-01,6860.23,income,Salaire,Salaire,MAD,synthetic,2025-04,0,0
+470,econome,2025-04-03,2000,expense,Logement,Loyer,MAD,synthetic,2025-04,1,0
+471,econome,2025-04-11,670.77,expense,Alimentation,Courses du mois,MAD,synthetic,2025-04,0,0
+472,econome,2025-04-12,198.59,expense,Transport,Transports du mois,MAD,synthetic,2025-04,0,0
+473,econome,2025-04-13,79.27,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-04,0,0
+474,econome,2025-04-14,238.37,expense,Factures,Factures du mois,MAD,synthetic,2025-04,0,0
+475,econome,2025-05-01,6739.1,income,Salaire,Salaire,MAD,synthetic,2025-05,0,0
+476,econome,2025-05-03,2000,expense,Logement,Loyer,MAD,synthetic,2025-05,1,0
+477,econome,2025-05-17,698.01,expense,Alimentation,Courses du mois,MAD,synthetic,2025-05,0,0
+478,econome,2025-05-18,235.83,expense,Transport,Transports du mois,MAD,synthetic,2025-05,0,0
+479,econome,2025-05-19,86.96,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-05,0,0
+480,econome,2025-05-10,291.5,expense,Factures,Factures du mois,MAD,synthetic,2025-05,0,0
+481,econome,2025-06-01,7080.86,income,Salaire,Salaire,MAD,synthetic,2025-06,0,0
+482,econome,2025-06-03,2000,expense,Logement,Loyer,MAD,synthetic,2025-06,1,0
+483,econome,2025-06-13,668.73,expense,Alimentation,Courses du mois,MAD,synthetic,2025-06,0,0
+484,econome,2025-06-14,208.36,expense,Transport,Transports du mois,MAD,synthetic,2025-06,0,0
+485,econome,2025-06-15,68.01,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-06,0,0
+486,econome,2025-06-16,237.6,expense,Factures,Factures du mois,MAD,synthetic,2025-06,0,0
+487,jeune_salarie,2024-01-01,6454.43,income,Salaire,Salaire,MAD,synthetic,2024-01,0,0
+488,jeune_salarie,2024-01-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-01,1,0
+489,jeune_salarie,2024-01-19,947.7,expense,Alimentation,Courses du mois,MAD,synthetic,2024-01,0,0
+490,jeune_salarie,2024-01-10,485.62,expense,Transport,Transports du mois,MAD,synthetic,2024-01,0,0
+491,jeune_salarie,2024-01-11,303.82,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-01,0,0
+492,jeune_salarie,2024-01-12,120.57,expense,Sante,Depenses sante,MAD,synthetic,2024-01,0,0
+493,jeune_salarie,2024-02-01,6313.91,income,Salaire,Salaire,MAD,synthetic,2024-02,0,0
+494,jeune_salarie,2024-02-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-02,1,0
+495,jeune_salarie,2024-02-15,914.05,expense,Alimentation,Courses du mois,MAD,synthetic,2024-02,0,0
+496,jeune_salarie,2024-02-16,524.44,expense,Transport,Transports du mois,MAD,synthetic,2024-02,0,0
+497,jeune_salarie,2024-02-17,338.58,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-02,0,0
+498,jeune_salarie,2024-02-18,109.13,expense,Sante,Depenses sante,MAD,synthetic,2024-02,0,0
+499,jeune_salarie,2024-03-01,6230.12,income,Salaire,Salaire,MAD,synthetic,2024-03,0,0
+500,jeune_salarie,2024-03-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-03,1,0
+501,jeune_salarie,2024-03-11,927.37,expense,Alimentation,Courses du mois,MAD,synthetic,2024-03,0,0
+502,jeune_salarie,2024-03-12,482.19,expense,Transport,Transports du mois,MAD,synthetic,2024-03,0,0
+503,jeune_salarie,2024-03-13,290.19,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-03,0,0
+504,jeune_salarie,2024-03-14,136.37,expense,Sante,Depenses sante,MAD,synthetic,2024-03,0,0
+505,jeune_salarie,2024-04-01,6663.24,income,Salaire,Salaire,MAD,synthetic,2024-04,0,0
+506,jeune_salarie,2024-04-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-04,1,0
+507,jeune_salarie,2024-04-17,976.93,expense,Alimentation,Courses du mois,MAD,synthetic,2024-04,0,0
+508,jeune_salarie,2024-04-18,417.88,expense,Transport,Transports du mois,MAD,synthetic,2024-04,0,0
+509,jeune_salarie,2024-04-19,275.91,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-04,0,0
+510,jeune_salarie,2024-04-10,103.03,expense,Sante,Depenses sante,MAD,synthetic,2024-04,0,0
+511,jeune_salarie,2024-05-01,6334.15,income,Salaire,Salaire,MAD,synthetic,2024-05,0,0
+512,jeune_salarie,2024-05-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-05,1,0
+513,jeune_salarie,2024-05-13,914.67,expense,Alimentation,Courses du mois,MAD,synthetic,2024-05,0,0
+514,jeune_salarie,2024-05-14,516.33,expense,Transport,Transports du mois,MAD,synthetic,2024-05,0,0
+515,jeune_salarie,2024-05-15,262.65,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-05,0,0
+516,jeune_salarie,2024-05-16,119.41,expense,Sante,Depenses sante,MAD,synthetic,2024-05,0,0
+517,jeune_salarie,2024-06-01,6584.35,income,Salaire,Salaire,MAD,synthetic,2024-06,0,0
+518,jeune_salarie,2024-06-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-06,1,0
+519,jeune_salarie,2024-06-19,826.25,expense,Alimentation,Courses du mois,MAD,synthetic,2024-06,0,0
+520,jeune_salarie,2024-06-10,492.18,expense,Transport,Transports du mois,MAD,synthetic,2024-06,0,0
+521,jeune_salarie,2024-06-11,306.91,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-06,0,0
+522,jeune_salarie,2024-06-12,112.25,expense,Sante,Depenses sante,MAD,synthetic,2024-06,0,0
+523,jeune_salarie,2024-07-01,6601.44,income,Salaire,Salaire,MAD,synthetic,2024-07,0,0
+524,jeune_salarie,2024-07-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-07,1,0
+525,jeune_salarie,2024-07-15,766.75,expense,Alimentation,Courses du mois,MAD,synthetic,2024-07,0,0
+526,jeune_salarie,2024-07-16,500.78,expense,Transport,Transports du mois,MAD,synthetic,2024-07,0,0
+527,jeune_salarie,2024-07-17,335.85,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-07,0,0
+528,jeune_salarie,2024-07-18,106.48,expense,Sante,Depenses sante,MAD,synthetic,2024-07,0,0
+529,jeune_salarie,2024-08-01,6451.35,income,Salaire,Salaire,MAD,synthetic,2024-08,0,0
+530,jeune_salarie,2024-08-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-08,1,0
+531,jeune_salarie,2024-08-11,820.4,expense,Alimentation,Courses du mois,MAD,synthetic,2024-08,0,0
+532,jeune_salarie,2024-08-12,533.38,expense,Transport,Transports du mois,MAD,synthetic,2024-08,0,0
+533,jeune_salarie,2024-08-13,309.39,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-08,0,0
+534,jeune_salarie,2024-08-14,104.11,expense,Sante,Depenses sante,MAD,synthetic,2024-08,0,0
+535,jeune_salarie,2024-09-01,6336.98,income,Salaire,Salaire,MAD,synthetic,2024-09,0,0
+536,jeune_salarie,2024-09-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-09,1,0
+537,jeune_salarie,2024-09-17,1032.23,expense,Alimentation,Courses du mois,MAD,synthetic,2024-09,0,0
+538,jeune_salarie,2024-09-18,454.39,expense,Transport,Transports du mois,MAD,synthetic,2024-09,0,0
+539,jeune_salarie,2024-09-19,339.15,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-09,0,0
+540,jeune_salarie,2024-09-10,130.04,expense,Sante,Depenses sante,MAD,synthetic,2024-09,0,0
+541,jeune_salarie,2024-10-01,6817.13,income,Salaire,Salaire,MAD,synthetic,2024-10,0,0
+542,jeune_salarie,2024-10-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-10,1,0
+543,jeune_salarie,2024-10-13,952.57,expense,Alimentation,Courses du mois,MAD,synthetic,2024-10,0,0
+544,jeune_salarie,2024-10-14,532.13,expense,Transport,Transports du mois,MAD,synthetic,2024-10,0,0
+545,jeune_salarie,2024-10-15,348.6,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-10,0,0
+546,jeune_salarie,2024-10-16,127.73,expense,Sante,Depenses sante,MAD,synthetic,2024-10,0,0
+547,jeune_salarie,2024-11-01,6642.53,income,Salaire,Salaire,MAD,synthetic,2024-11,0,0
+548,jeune_salarie,2024-11-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-11,1,0
+549,jeune_salarie,2024-11-19,924.01,expense,Alimentation,Courses du mois,MAD,synthetic,2024-11,0,0
+550,jeune_salarie,2024-11-10,513.31,expense,Transport,Transports du mois,MAD,synthetic,2024-11,0,0
+551,jeune_salarie,2024-11-11,312.53,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-11,0,0
+552,jeune_salarie,2024-11-12,139.68,expense,Sante,Depenses sante,MAD,synthetic,2024-11,0,0
+553,jeune_salarie,2024-12-01,6658.38,income,Salaire,Salaire,MAD,synthetic,2024-12,0,0
+554,jeune_salarie,2024-12-03,2400,expense,Logement,Loyer,MAD,synthetic,2024-12,1,0
+555,jeune_salarie,2024-12-15,914.52,expense,Alimentation,Courses du mois,MAD,synthetic,2024-12,0,0
+556,jeune_salarie,2024-12-16,423.32,expense,Transport,Transports du mois,MAD,synthetic,2024-12,0,0
+557,jeune_salarie,2024-12-17,280.96,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-12,0,0
+558,jeune_salarie,2024-12-18,128.78,expense,Sante,Depenses sante,MAD,synthetic,2024-12,0,0
+559,jeune_salarie,2025-01-01,6672.78,income,Salaire,Salaire,MAD,synthetic,2025-01,0,0
+560,jeune_salarie,2025-01-03,2400,expense,Logement,Loyer,MAD,synthetic,2025-01,1,0
+561,jeune_salarie,2025-01-11,929.21,expense,Alimentation,Courses du mois,MAD,synthetic,2025-01,0,0
+562,jeune_salarie,2025-01-12,481.21,expense,Transport,Transports du mois,MAD,synthetic,2025-01,0,0
+563,jeune_salarie,2025-01-13,283.83,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-01,0,0
+564,jeune_salarie,2025-01-14,105.25,expense,Sante,Depenses sante,MAD,synthetic,2025-01,0,0
+565,jeune_salarie,2025-02-01,6360.72,income,Salaire,Salaire,MAD,synthetic,2025-02,0,0
+566,jeune_salarie,2025-02-03,2400,expense,Logement,Loyer,MAD,synthetic,2025-02,1,0
+567,jeune_salarie,2025-02-17,850.59,expense,Alimentation,Courses du mois,MAD,synthetic,2025-02,0,0
+568,jeune_salarie,2025-02-18,432.85,expense,Transport,Transports du mois,MAD,synthetic,2025-02,0,0
+569,jeune_salarie,2025-02-19,311.72,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-02,0,0
+570,jeune_salarie,2025-02-10,107.81,expense,Sante,Depenses sante,MAD,synthetic,2025-02,0,0
+571,jeune_salarie,2025-03-01,6325.32,income,Salaire,Salaire,MAD,synthetic,2025-03,0,0
+572,jeune_salarie,2025-03-03,2400,expense,Logement,Loyer,MAD,synthetic,2025-03,1,0
+573,jeune_salarie,2025-03-13,983.59,expense,Alimentation,Courses du mois,MAD,synthetic,2025-03,0,0
+574,jeune_salarie,2025-03-14,493.76,expense,Transport,Transports du mois,MAD,synthetic,2025-03,0,0
+575,jeune_salarie,2025-03-15,261.74,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-03,0,0
+576,jeune_salarie,2025-03-16,119.12,expense,Sante,Depenses sante,MAD,synthetic,2025-03,0,0
+577,jeune_salarie,2025-04-01,6527.7,income,Salaire,Salaire,MAD,synthetic,2025-04,0,0
+578,jeune_salarie,2025-04-03,2400,expense,Logement,Loyer,MAD,synthetic,2025-04,1,0
+579,jeune_salarie,2025-04-19,895.97,expense,Alimentation,Courses du mois,MAD,synthetic,2025-04,0,0
+580,jeune_salarie,2025-04-10,415.08,expense,Transport,Transports du mois,MAD,synthetic,2025-04,0,0
+581,jeune_salarie,2025-04-11,299.12,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-04,0,0
+582,jeune_salarie,2025-04-12,140.0,expense,Sante,Depenses sante,MAD,synthetic,2025-04,0,0
+583,jeune_salarie,2025-05-01,6554.65,income,Salaire,Salaire,MAD,synthetic,2025-05,0,0
+584,jeune_salarie,2025-05-03,2400,expense,Logement,Loyer,MAD,synthetic,2025-05,1,0
+585,jeune_salarie,2025-05-15,984.09,expense,Alimentation,Courses du mois,MAD,synthetic,2025-05,0,0
+586,jeune_salarie,2025-05-16,517.44,expense,Transport,Transports du mois,MAD,synthetic,2025-05,0,0
+587,jeune_salarie,2025-05-17,335.39,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-05,0,0
+588,jeune_salarie,2025-05-18,117.98,expense,Sante,Depenses sante,MAD,synthetic,2025-05,0,0
+589,jeune_salarie,2025-06-01,6178.83,income,Salaire,Salaire,MAD,synthetic,2025-06,0,0
+590,jeune_salarie,2025-06-03,2400,expense,Logement,Loyer,MAD,synthetic,2025-06,1,0
+591,jeune_salarie,2025-06-11,875.8,expense,Alimentation,Courses du mois,MAD,synthetic,2025-06,0,0
+592,jeune_salarie,2025-06-12,501.17,expense,Transport,Transports du mois,MAD,synthetic,2025-06,0,0
+593,jeune_salarie,2025-06-13,344.61,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-06,0,0
+594,jeune_salarie,2025-06-14,142.04,expense,Sante,Depenses sante,MAD,synthetic,2025-06,0,0
+595,famille,2024-01-01,11902.83,income,Salaire,Salaire,MAD,synthetic,2024-01,0,0
+596,famille,2024-01-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-01,1,0
+597,famille,2024-01-17,2445.59,expense,Alimentation,Courses du mois,MAD,synthetic,2024-01,0,0
+598,famille,2024-01-18,728.8,expense,Transport,Transports du mois,MAD,synthetic,2024-01,0,0
+599,famille,2024-01-19,636.68,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-01,0,0
+600,famille,2024-01-10,741.75,expense,Factures,Factures du mois,MAD,synthetic,2024-01,0,0
+601,famille,2024-01-11,185.36,expense,Sante,Depenses sante,MAD,synthetic,2024-01,0,0
+602,famille,2024-02-01,11923.0,income,Salaire,Salaire,MAD,synthetic,2024-02,0,0
+603,famille,2024-02-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-02,1,0
+604,famille,2024-02-14,1892.35,expense,Alimentation,Courses du mois,MAD,synthetic,2024-02,0,0
+605,famille,2024-02-15,677.35,expense,Transport,Transports du mois,MAD,synthetic,2024-02,0,0
+606,famille,2024-02-16,652.62,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-02,0,0
+607,famille,2024-02-17,793.21,expense,Factures,Factures du mois,MAD,synthetic,2024-02,0,0
+608,famille,2024-02-18,181.55,expense,Sante,Depenses sante,MAD,synthetic,2024-02,0,0
+609,famille,2024-03-01,11960.87,income,Salaire,Salaire,MAD,synthetic,2024-03,0,0
+610,famille,2024-03-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-03,1,0
+611,famille,2024-03-11,1968.27,expense,Alimentation,Courses du mois,MAD,synthetic,2024-03,0,0
+612,famille,2024-03-12,747.45,expense,Transport,Transports du mois,MAD,synthetic,2024-03,0,0
+613,famille,2024-03-13,515.66,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-03,0,0
+614,famille,2024-03-14,790.33,expense,Factures,Factures du mois,MAD,synthetic,2024-03,0,0
+615,famille,2024-03-15,209.51,expense,Sante,Depenses sante,MAD,synthetic,2024-03,0,0
+616,famille,2024-04-01,11432.52,income,Salaire,Salaire,MAD,synthetic,2024-04,0,0
+617,famille,2024-04-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-04,1,0
+618,famille,2024-04-18,2364.92,expense,Alimentation,Courses du mois,MAD,synthetic,2024-04,0,0
+619,famille,2024-04-19,628.25,expense,Transport,Transports du mois,MAD,synthetic,2024-04,0,0
+620,famille,2024-04-10,606.96,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-04,0,0
+621,famille,2024-04-11,694.08,expense,Factures,Factures du mois,MAD,synthetic,2024-04,0,0
+622,famille,2024-04-12,196.54,expense,Sante,Depenses sante,MAD,synthetic,2024-04,0,0
+623,famille,2024-05-01,11653.99,income,Salaire,Salaire,MAD,synthetic,2024-05,0,0
+624,famille,2024-05-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-05,1,0
+625,famille,2024-05-15,2121.67,expense,Alimentation,Courses du mois,MAD,synthetic,2024-05,0,0
+626,famille,2024-05-16,781.5,expense,Transport,Transports du mois,MAD,synthetic,2024-05,0,0
+627,famille,2024-05-17,589.62,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-05,0,0
+628,famille,2024-05-18,890.56,expense,Factures,Factures du mois,MAD,synthetic,2024-05,0,0
+629,famille,2024-05-19,228.23,expense,Sante,Depenses sante,MAD,synthetic,2024-05,0,0
+630,famille,2024-06-01,11702.73,income,Salaire,Salaire,MAD,synthetic,2024-06,0,0
+631,famille,2024-06-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-06,1,0
+632,famille,2024-06-12,1933.07,expense,Alimentation,Courses du mois,MAD,synthetic,2024-06,0,0
+633,famille,2024-06-13,599.75,expense,Transport,Transports du mois,MAD,synthetic,2024-06,0,0
+634,famille,2024-06-14,623.28,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-06,0,0
+635,famille,2024-06-15,959.97,expense,Factures,Factures du mois,MAD,synthetic,2024-06,0,0
+636,famille,2024-06-16,194.5,expense,Sante,Depenses sante,MAD,synthetic,2024-06,0,0
+637,famille,2024-07-01,12180.17,income,Salaire,Salaire,MAD,synthetic,2024-07,0,0
+638,famille,2024-07-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-07,1,0
+639,famille,2024-07-19,2471.55,expense,Alimentation,Courses du mois,MAD,synthetic,2024-07,0,0
+640,famille,2024-07-10,754.68,expense,Transport,Transports du mois,MAD,synthetic,2024-07,0,0
+641,famille,2024-07-11,668.39,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-07,0,0
+642,famille,2024-07-12,945.89,expense,Factures,Factures du mois,MAD,synthetic,2024-07,0,0
+643,famille,2024-07-13,183.96,expense,Sante,Depenses sante,MAD,synthetic,2024-07,0,0
+644,famille,2024-08-01,11424.46,income,Salaire,Salaire,MAD,synthetic,2024-08,0,0
+645,famille,2024-08-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-08,1,0
+646,famille,2024-08-16,1987.33,expense,Alimentation,Courses du mois,MAD,synthetic,2024-08,0,0
+647,famille,2024-08-17,625.92,expense,Transport,Transports du mois,MAD,synthetic,2024-08,0,0
+648,famille,2024-08-18,650.59,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-08,0,0
+649,famille,2024-08-19,837.91,expense,Factures,Factures du mois,MAD,synthetic,2024-08,0,0
+650,famille,2024-08-10,185.26,expense,Sante,Depenses sante,MAD,synthetic,2024-08,0,0
+651,famille,2024-09-01,12239.36,income,Salaire,Salaire,MAD,synthetic,2024-09,0,0
+652,famille,2024-09-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-09,1,0
+653,famille,2024-09-13,2460.51,expense,Alimentation,Courses du mois,MAD,synthetic,2024-09,0,0
+654,famille,2024-09-14,636.11,expense,Transport,Transports du mois,MAD,synthetic,2024-09,0,0
+655,famille,2024-09-15,637.52,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-09,0,0
+656,famille,2024-09-16,889.42,expense,Factures,Factures du mois,MAD,synthetic,2024-09,0,0
+657,famille,2024-09-17,178.02,expense,Sante,Depenses sante,MAD,synthetic,2024-09,0,0
+658,famille,2024-10-01,12383.16,income,Salaire,Salaire,MAD,synthetic,2024-10,0,0
+659,famille,2024-10-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-10,1,0
+660,famille,2024-10-10,2612.83,expense,Alimentation,Courses du mois,MAD,synthetic,2024-10,0,0
+661,famille,2024-10-11,621.48,expense,Transport,Transports du mois,MAD,synthetic,2024-10,0,0
+662,famille,2024-10-12,515.39,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-10,0,0
+663,famille,2024-10-13,767.35,expense,Factures,Factures du mois,MAD,synthetic,2024-10,0,0
+664,famille,2024-10-14,217.41,expense,Sante,Depenses sante,MAD,synthetic,2024-10,0,0
+665,famille,2024-11-01,12549.81,income,Salaire,Salaire,MAD,synthetic,2024-11,0,0
+666,famille,2024-11-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-11,1,0
+667,famille,2024-11-17,2175.42,expense,Alimentation,Courses du mois,MAD,synthetic,2024-11,0,0
+668,famille,2024-11-18,770.18,expense,Transport,Transports du mois,MAD,synthetic,2024-11,0,0
+669,famille,2024-11-19,525.96,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-11,0,0
+670,famille,2024-11-10,873.37,expense,Factures,Factures du mois,MAD,synthetic,2024-11,0,0
+671,famille,2024-11-11,213.91,expense,Sante,Depenses sante,MAD,synthetic,2024-11,0,0
+672,famille,2024-12-01,11522.28,income,Salaire,Salaire,MAD,synthetic,2024-12,0,0
+673,famille,2024-12-03,4000,expense,Logement,Loyer,MAD,synthetic,2024-12,1,0
+674,famille,2024-12-14,2464.81,expense,Alimentation,Courses du mois,MAD,synthetic,2024-12,0,0
+675,famille,2024-12-15,803.32,expense,Transport,Transports du mois,MAD,synthetic,2024-12,0,0
+676,famille,2024-12-16,636.09,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-12,0,0
+677,famille,2024-12-17,713.9,expense,Factures,Factures du mois,MAD,synthetic,2024-12,0,0
+678,famille,2024-12-18,238.87,expense,Sante,Depenses sante,MAD,synthetic,2024-12,0,0
+679,famille,2025-01-01,12339.16,income,Salaire,Salaire,MAD,synthetic,2025-01,0,0
+680,famille,2025-01-03,4000,expense,Logement,Loyer,MAD,synthetic,2025-01,1,0
+681,famille,2025-01-11,2137.35,expense,Alimentation,Courses du mois,MAD,synthetic,2025-01,0,0
+682,famille,2025-01-12,699.95,expense,Transport,Transports du mois,MAD,synthetic,2025-01,0,0
+683,famille,2025-01-13,587.82,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-01,0,0
+684,famille,2025-01-14,821.67,expense,Factures,Factures du mois,MAD,synthetic,2025-01,0,0
+685,famille,2025-01-15,193.89,expense,Sante,Depenses sante,MAD,synthetic,2025-01,0,0
+686,famille,2025-02-01,12419.49,income,Salaire,Salaire,MAD,synthetic,2025-02,0,0
+687,famille,2025-02-03,4000,expense,Logement,Loyer,MAD,synthetic,2025-02,1,0
+688,famille,2025-02-18,2503.19,expense,Alimentation,Courses du mois,MAD,synthetic,2025-02,0,0
+689,famille,2025-02-19,620.86,expense,Transport,Transports du mois,MAD,synthetic,2025-02,0,0
+690,famille,2025-02-10,711.77,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-02,0,0
+691,famille,2025-02-11,857.96,expense,Factures,Factures du mois,MAD,synthetic,2025-02,0,0
+692,famille,2025-02-12,228.01,expense,Sante,Depenses sante,MAD,synthetic,2025-02,0,0
+693,famille,2025-03-01,12248.77,income,Salaire,Salaire,MAD,synthetic,2025-03,0,0
+694,famille,2025-03-03,4000,expense,Logement,Loyer,MAD,synthetic,2025-03,1,0
+695,famille,2025-03-15,2205.33,expense,Alimentation,Courses du mois,MAD,synthetic,2025-03,0,0
+696,famille,2025-03-16,774.78,expense,Transport,Transports du mois,MAD,synthetic,2025-03,0,0
+697,famille,2025-03-17,712.75,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-03,0,0
+698,famille,2025-03-18,755.62,expense,Factures,Factures du mois,MAD,synthetic,2025-03,0,0
+699,famille,2025-03-19,226.57,expense,Sante,Depenses sante,MAD,synthetic,2025-03,0,0
+700,famille,2025-04-01,12045.81,income,Salaire,Salaire,MAD,synthetic,2025-04,0,0
+701,famille,2025-04-03,4000,expense,Logement,Loyer,MAD,synthetic,2025-04,1,0
+702,famille,2025-04-12,2242.29,expense,Alimentation,Courses du mois,MAD,synthetic,2025-04,0,0
+703,famille,2025-04-13,701.72,expense,Transport,Transports du mois,MAD,synthetic,2025-04,0,0
+704,famille,2025-04-14,663.52,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-04,0,0
+705,famille,2025-04-15,755.15,expense,Factures,Factures du mois,MAD,synthetic,2025-04,0,0
+706,famille,2025-04-16,229.62,expense,Sante,Depenses sante,MAD,synthetic,2025-04,0,0
+707,famille,2025-05-01,12396.88,income,Salaire,Salaire,MAD,synthetic,2025-05,0,0
+708,famille,2025-05-03,4000,expense,Logement,Loyer,MAD,synthetic,2025-05,1,0
+709,famille,2025-05-19,1936.73,expense,Alimentation,Courses du mois,MAD,synthetic,2025-05,0,0
+710,famille,2025-05-10,811.0,expense,Transport,Transports du mois,MAD,synthetic,2025-05,0,0
+711,famille,2025-05-11,561.21,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-05,0,0
+712,famille,2025-05-12,810.12,expense,Factures,Factures du mois,MAD,synthetic,2025-05,0,0
+713,famille,2025-05-13,212.72,expense,Sante,Depenses sante,MAD,synthetic,2025-05,0,0
+714,famille,2025-06-01,11854.79,income,Salaire,Salaire,MAD,synthetic,2025-06,0,0
+715,famille,2025-06-03,4000,expense,Logement,Loyer,MAD,synthetic,2025-06,1,0
+716,famille,2025-06-16,1892.1,expense,Alimentation,Courses du mois,MAD,synthetic,2025-06,0,0
+717,famille,2025-06-17,803.48,expense,Transport,Transports du mois,MAD,synthetic,2025-06,0,0
+718,famille,2025-06-18,548.19,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-06,0,0
+719,famille,2025-06-19,739.39,expense,Factures,Factures du mois,MAD,synthetic,2025-06,0,0
+720,famille,2025-06-10,225.85,expense,Sante,Depenses sante,MAD,synthetic,2025-06,0,0
+721,freelance,2024-01-01,6542.03,income,Salaire,Salaire,MAD,synthetic,2024-01,0,0
+722,freelance,2024-01-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-01,1,0
+723,freelance,2024-01-13,1158.11,expense,Alimentation,Courses du mois,MAD,synthetic,2024-01,0,0
+724,freelance,2024-01-14,219.08,expense,Transport,Transports du mois,MAD,synthetic,2024-01,0,0
+725,freelance,2024-01-15,378.68,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-01,0,0
+726,freelance,2024-01-16,256.07,expense,Materiel,Petit materiel,MAD,synthetic,2024-01,0,0
+727,freelance,2024-02-01,10188.38,income,Salaire,Salaire,MAD,synthetic,2024-02,0,0
+728,freelance,2024-02-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-02,1,0
+729,freelance,2024-02-19,879.96,expense,Alimentation,Courses du mois,MAD,synthetic,2024-02,0,0
+730,freelance,2024-02-10,220.41,expense,Transport,Transports du mois,MAD,synthetic,2024-02,0,0
+731,freelance,2024-02-11,408.4,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-02,0,0
+732,freelance,2024-02-12,334.61,expense,Materiel,Petit materiel,MAD,synthetic,2024-02,0,0
+733,freelance,2024-03-01,8643.66,income,Salaire,Salaire,MAD,synthetic,2024-03,0,0
+734,freelance,2024-03-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-03,1,0
+735,freelance,2024-03-15,1076.07,expense,Alimentation,Courses du mois,MAD,synthetic,2024-03,0,0
+736,freelance,2024-03-16,204.36,expense,Transport,Transports du mois,MAD,synthetic,2024-03,0,0
+737,freelance,2024-03-17,451.01,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-03,0,0
+738,freelance,2024-03-18,264.77,expense,Materiel,Petit materiel,MAD,synthetic,2024-03,0,0
+739,freelance,2024-04-01,5829.58,income,Salaire,Salaire,MAD,synthetic,2024-04,0,0
+740,freelance,2024-04-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-04,1,0
+741,freelance,2024-04-11,1092.13,expense,Alimentation,Courses du mois,MAD,synthetic,2024-04,0,0
+742,freelance,2024-04-12,191.43,expense,Transport,Transports du mois,MAD,synthetic,2024-04,0,0
+743,freelance,2024-04-13,421.42,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-04,0,0
+744,freelance,2024-04-14,304.69,expense,Materiel,Petit materiel,MAD,synthetic,2024-04,0,0
+745,freelance,2024-05-01,7685.53,income,Salaire,Salaire,MAD,synthetic,2024-05,0,0
+746,freelance,2024-05-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-05,1,0
+747,freelance,2024-05-17,998.93,expense,Alimentation,Courses du mois,MAD,synthetic,2024-05,0,0
+748,freelance,2024-05-18,222.22,expense,Transport,Transports du mois,MAD,synthetic,2024-05,0,0
+749,freelance,2024-05-19,386.31,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-05,0,0
+750,freelance,2024-05-10,328.8,expense,Materiel,Petit materiel,MAD,synthetic,2024-05,0,0
+751,freelance,2024-06-01,6125.5,income,Salaire,Salaire,MAD,synthetic,2024-06,0,0
+752,freelance,2024-06-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-06,1,0
+753,freelance,2024-06-13,937.99,expense,Alimentation,Courses du mois,MAD,synthetic,2024-06,0,0
+754,freelance,2024-06-14,178.45,expense,Transport,Transports du mois,MAD,synthetic,2024-06,0,0
+755,freelance,2024-06-15,366.96,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-06,0,0
+756,freelance,2024-06-16,267.55,expense,Materiel,Petit materiel,MAD,synthetic,2024-06,0,0
+757,freelance,2024-07-01,7715.18,income,Salaire,Salaire,MAD,synthetic,2024-07,0,0
+758,freelance,2024-07-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-07,1,0
+759,freelance,2024-07-19,1116.77,expense,Alimentation,Courses du mois,MAD,synthetic,2024-07,0,0
+760,freelance,2024-07-10,182.96,expense,Transport,Transports du mois,MAD,synthetic,2024-07,0,0
+761,freelance,2024-07-11,370.29,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-07,0,0
+762,freelance,2024-07-12,305.84,expense,Materiel,Petit materiel,MAD,synthetic,2024-07,0,0
+763,freelance,2024-08-01,8847.51,income,Salaire,Salaire,MAD,synthetic,2024-08,0,0
+764,freelance,2024-08-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-08,1,0
+765,freelance,2024-08-15,1191.81,expense,Alimentation,Courses du mois,MAD,synthetic,2024-08,0,0
+766,freelance,2024-08-16,206.72,expense,Transport,Transports du mois,MAD,synthetic,2024-08,0,0
+767,freelance,2024-08-17,379.62,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-08,0,0
+768,freelance,2024-08-18,265.56,expense,Materiel,Petit materiel,MAD,synthetic,2024-08,0,0
+769,freelance,2024-09-01,5664.71,income,Salaire,Salaire,MAD,synthetic,2024-09,0,0
+770,freelance,2024-09-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-09,1,0
+771,freelance,2024-09-11,929.62,expense,Alimentation,Courses du mois,MAD,synthetic,2024-09,0,0
+772,freelance,2024-09-12,182.56,expense,Transport,Transports du mois,MAD,synthetic,2024-09,0,0
+773,freelance,2024-09-13,341.98,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-09,0,0
+774,freelance,2024-09-14,311.08,expense,Materiel,Petit materiel,MAD,synthetic,2024-09,0,0
+775,freelance,2024-10-01,6145.87,income,Salaire,Salaire,MAD,synthetic,2024-10,0,0
+776,freelance,2024-10-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-10,1,0
+777,freelance,2024-10-17,1191.0,expense,Alimentation,Courses du mois,MAD,synthetic,2024-10,0,0
+778,freelance,2024-10-18,208.74,expense,Transport,Transports du mois,MAD,synthetic,2024-10,0,0
+779,freelance,2024-10-19,437.64,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-10,0,0
+780,freelance,2024-10-10,268.26,expense,Materiel,Petit materiel,MAD,synthetic,2024-10,0,0
+781,freelance,2024-11-01,9710.77,income,Salaire,Salaire,MAD,synthetic,2024-11,0,0
+782,freelance,2024-11-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-11,1,0
+783,freelance,2024-11-13,1021.81,expense,Alimentation,Courses du mois,MAD,synthetic,2024-11,0,0
+784,freelance,2024-11-14,231.09,expense,Transport,Transports du mois,MAD,synthetic,2024-11,0,0
+785,freelance,2024-11-15,420.37,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-11,0,0
+786,freelance,2024-11-16,304.29,expense,Materiel,Petit materiel,MAD,synthetic,2024-11,0,0
+787,freelance,2024-12-01,7142.81,income,Salaire,Salaire,MAD,synthetic,2024-12,0,0
+788,freelance,2024-12-03,2500,expense,Logement,Loyer,MAD,synthetic,2024-12,1,0
+789,freelance,2024-12-19,914.53,expense,Alimentation,Courses du mois,MAD,synthetic,2024-12,0,0
+790,freelance,2024-12-10,173.6,expense,Transport,Transports du mois,MAD,synthetic,2024-12,0,0
+791,freelance,2024-12-11,471.75,expense,Loisirs,Sorties du mois,MAD,synthetic,2024-12,0,0
+792,freelance,2024-12-12,305.16,expense,Materiel,Petit materiel,MAD,synthetic,2024-12,0,0
+793,freelance,2025-01-01,9432.69,income,Salaire,Salaire,MAD,synthetic,2025-01,0,0
+794,freelance,2025-01-03,2500,expense,Logement,Loyer,MAD,synthetic,2025-01,1,0
+795,freelance,2025-01-15,990.25,expense,Alimentation,Courses du mois,MAD,synthetic,2025-01,0,0
+796,freelance,2025-01-16,175.19,expense,Transport,Transports du mois,MAD,synthetic,2025-01,0,0
+797,freelance,2025-01-17,428.12,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-01,0,0
+798,freelance,2025-01-18,260.63,expense,Materiel,Petit materiel,MAD,synthetic,2025-01,0,0
+799,freelance,2025-02-01,5395.19,income,Salaire,Salaire,MAD,synthetic,2025-02,0,0
+800,freelance,2025-02-03,2500,expense,Logement,Loyer,MAD,synthetic,2025-02,1,0
+801,freelance,2025-02-11,1046.99,expense,Alimentation,Courses du mois,MAD,synthetic,2025-02,0,0
+802,freelance,2025-02-12,191.27,expense,Transport,Transports du mois,MAD,synthetic,2025-02,0,0
+803,freelance,2025-02-13,479.15,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-02,0,0
+804,freelance,2025-02-14,267.44,expense,Materiel,Petit materiel,MAD,synthetic,2025-02,0,0
+805,freelance,2025-03-01,9086.66,income,Salaire,Salaire,MAD,synthetic,2025-03,0,0
+806,freelance,2025-03-03,2500,expense,Logement,Loyer,MAD,synthetic,2025-03,1,0
+807,freelance,2025-03-17,1062.21,expense,Alimentation,Courses du mois,MAD,synthetic,2025-03,0,0
+808,freelance,2025-03-18,225.35,expense,Transport,Transports du mois,MAD,synthetic,2025-03,0,0
+809,freelance,2025-03-19,371.6,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-03,0,0
+810,freelance,2025-03-10,309.87,expense,Materiel,Petit materiel,MAD,synthetic,2025-03,0,0
+811,freelance,2025-04-01,7203.09,income,Salaire,Salaire,MAD,synthetic,2025-04,0,0
+812,freelance,2025-04-03,2500,expense,Logement,Loyer,MAD,synthetic,2025-04,1,0
+813,freelance,2025-04-13,1004.95,expense,Alimentation,Courses du mois,MAD,synthetic,2025-04,0,0
+814,freelance,2025-04-14,230.21,expense,Transport,Transports du mois,MAD,synthetic,2025-04,0,0
+815,freelance,2025-04-15,478.6,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-04,0,0
+816,freelance,2025-04-16,287.06,expense,Materiel,Petit materiel,MAD,synthetic,2025-04,0,0
+817,freelance,2025-05-01,8226.16,income,Salaire,Salaire,MAD,synthetic,2025-05,0,0
+818,freelance,2025-05-03,2500,expense,Logement,Loyer,MAD,synthetic,2025-05,1,0
+819,freelance,2025-05-19,1063.37,expense,Alimentation,Courses du mois,MAD,synthetic,2025-05,0,0
+820,freelance,2025-05-10,221.81,expense,Transport,Transports du mois,MAD,synthetic,2025-05,0,0
+821,freelance,2025-05-11,472.66,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-05,0,0
+822,freelance,2025-05-12,276.82,expense,Materiel,Petit materiel,MAD,synthetic,2025-05,0,0
+823,freelance,2025-06-01,5766.15,income,Salaire,Salaire,MAD,synthetic,2025-06,0,0
+824,freelance,2025-06-03,2500,expense,Logement,Loyer,MAD,synthetic,2025-06,1,0
+825,freelance,2025-06-15,1081.15,expense,Alimentation,Courses du mois,MAD,synthetic,2025-06,0,0
+826,freelance,2025-06-16,180.99,expense,Transport,Transports du mois,MAD,synthetic,2025-06,0,0
+827,freelance,2025-06-17,364.33,expense,Loisirs,Sorties du mois,MAD,synthetic,2025-06,0,0
+828,freelance,2025-06-18,262.88,expense,Materiel,Petit materiel,MAD,synthetic,2025-06,0,0

@@ -1,0 +1,99 @@
+{
+  "dataset": "synthetic MAD profiles",
+  "seed": 42,
+  "profiles": 8,
+  "split": "temporal, last 20 percent of each profile",
+  "target": "next closed month is never used as an input",
+  "global": {
+    "baseline_mae": 171.49,
+    "baseline_rmse": 304.66,
+    "model_mae": 217.97,
+    "model_rmse": 462.33,
+    "beats_baseline": false,
+    "model_version": "baseline-mean3-v1"
+  },
+  "by_category": [
+    {
+      "category": "Alimentation",
+      "baseline_mae": 84.47,
+      "model_mae": 109.05,
+      "rows": 24
+    },
+    {
+      "category": "Factures",
+      "baseline_mae": 31.03,
+      "model_mae": 28.15,
+      "rows": 9
+    },
+    {
+      "category": "Logement",
+      "baseline_mae": 0.0,
+      "model_mae": 2.16,
+      "rows": 24
+    },
+    {
+      "category": "Loisirs",
+      "baseline_mae": 101.18,
+      "model_mae": 127.39,
+      "rows": 24
+    },
+    {
+      "category": "Materiel",
+      "baseline_mae": 15.81,
+      "model_mae": 12.36,
+      "rows": 3
+    },
+    {
+      "category": "Sante",
+      "baseline_mae": 13.61,
+      "model_mae": 17.59,
+      "rows": 6
+    },
+    {
+      "category": "Transport",
+      "baseline_mae": 31.39,
+      "model_mae": 30.34,
+      "rows": 24
+    }
+  ],
+  "category_text": {
+    "macro_f1": 1.0,
+    "model": "tfidf-logreg-v1",
+    "caveat": "Score mesuré sur des phrases synthétiques générées depuis la catégorie. Ce n'est pas une performance sur des relevés réels."
+  },
+  "anomalies": {
+    "model": "isolation-forest-synthetic-v1",
+    "injected": 1,
+    "detected": 1
+  },
+  "public_dataset": {
+    "available": true,
+    "path": "expenses_features.csv",
+    "rows": 277,
+    "distinct_months": 5,
+    "start": "2021-11-21",
+    "end": "2022-03-02",
+    "currencies": [
+      "INR",
+      "USD"
+    ],
+    "missing_amount": 0,
+    "categories": [
+      "Allowance",
+      "Apparel",
+      "Beauty",
+      "Education",
+      "Food",
+      "Gift",
+      "Household",
+      "Other",
+      "Petty cash",
+      "Salary",
+      "Self-development",
+      "Social Life",
+      "Transportation"
+    ],
+    "license": "unknown \u2014 not used to train the user-facing model",
+    "used_for_user_forecast": false
+  }
+}
