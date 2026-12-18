@@ -1,6 +1,7 @@
 import { useState } from "react";
-import { Bell, Search } from "lucide-react";
+import { Bell, Search, Sun, Moon } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import { useTheme } from "../context/ThemeContext";
 
 interface HeaderProps {
   title?: string;
@@ -16,6 +17,7 @@ export default function Header({
   hasNotifications = false,
 }: HeaderProps) {
   const navigate = useNavigate();
+  const { theme, toggleTheme } = useTheme();
   const [query, setQuery] = useState("");
   const userName = localStorage.getItem("user_name") || "Ismail Alahyane";
 
@@ -51,6 +53,16 @@ export default function Header({
       )}
 
       <div className="header-right" style={{ marginLeft: "auto" }}>
+        <button
+          type="button"
+          className="theme-icon-btn"
+          aria-label="Changer de thème"
+          onClick={toggleTheme}
+          title={theme === "dark" ? "Passer au mode clair" : "Passer au mode sombre"}
+        >
+          {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
+        </button>
+
         <button
           className="icon-badge-btn"
           aria-label="Notifications"

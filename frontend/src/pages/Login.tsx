@@ -1,10 +1,12 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { Mail, Lock, ArrowRight, TrendingUp, Sparkles } from "lucide-react";
+import { Mail, Lock, ArrowRight, TrendingUp, Sun, Moon, ArrowLeft } from "lucide-react";
 import { apiErrorMessage, getMe, loginUser, saveSession } from "../services/api";
+import { useTheme } from "../context/ThemeContext";
 
 export default function Login() {
   const navigate = useNavigate();
+  const { theme, toggleTheme } = useTheme();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
@@ -21,7 +23,7 @@ export default function Login() {
 
       const account = await getMe();
       saveSession(response.data.access_token, account.data);
-      navigate("/");
+      navigate("/dashboard");
     } catch (err) {
       localStorage.removeItem("access_token");
       setError(apiErrorMessage(err, "Email ou mot de passe incorrect."));
@@ -30,13 +32,22 @@ export default function Login() {
     }
   };
 
-  const handleDemoFill = () => {
-    setEmail("demo.plan@example.com");
-    setPassword("secret123");
-  };
-
   return (
     <div className="auth-page">
+      <div className="auth-topbar">
+        <Link to="/" className="auth-back-link">
+          <ArrowLeft size={16} />
+          <span>Accueil</span>
+        </Link>
+        <button
+          type="button"
+          className="theme-icon-btn"
+          onClick={toggleTheme}
+          title={theme === "dark" ? "Passer au mode clair" : "Passer au mode sombre"}
+        >
+          {theme === "dark" ? <Sun size={17} /> : <Moon size={17} />}
+        </button>
+      </div>
       <form className="auth-card" onSubmit={handleSubmit}>
         <div className="auth-header">
           <div className="auth-logo-badge">
@@ -46,15 +57,6 @@ export default function Login() {
           <p className="auth-subtitle">
             Connectez-vous à votre espace <strong>Smart Expense AI</strong>
           </p>
-        </div>
-
-        {/* Bouton démo 1 clic */}
-        <div className="auth-demo-pill" onClick={handleDemoFill} title="Cliquer pour remplir automatiquement">
-          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <Sparkles size={16} color="#10b981" />
-            <span>Tester avec le compte démo</span>
-          </div>
-          <span style={{ fontSize: 11, fontWeight: 700, color: "var(--primary)" }}>Remplir →</span>
         </div>
 
         {/* Champ Email */}

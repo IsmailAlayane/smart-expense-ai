@@ -1,12 +1,11 @@
-import { useEffect, useState } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import {
   LayoutDashboard,
   Receipt,
+  CalendarClock,
   BrainCircuit,
   Target,
   MessageSquareText,
-  PieChart,
   Settings,
   Sun,
   Moon,
@@ -14,29 +13,23 @@ import {
   LogOut,
 } from "lucide-react";
 import { logout } from "../services/api";
+import { useTheme } from "../context/ThemeContext";
 
 const menuItems = [
-  { name: "Dashboard", path: "/", icon: LayoutDashboard },
+  { name: "Dashboard", path: "/dashboard", icon: LayoutDashboard },
   { name: "Transactions", path: "/transactions", icon: Receipt },
+  { name: "Factures fixes", path: "/recurring", icon: CalendarClock },
   { name: "Prévisions", path: "/predictions", icon: BrainCircuit },
   { name: "Objectifs", path: "/goals", icon: Target },
   { name: "Assistant IA", path: "/assistant", icon: MessageSquareText },
-  { name: "Rapports", path: "/analytics", icon: PieChart },
   { name: "Paramètres", path: "/settings", icon: Settings },
 ];
 
 export default function Sidebar() {
   const navigate = useNavigate();
-  const [theme, setTheme] = useState<"light" | "dark">(() => {
-    return (localStorage.getItem("theme") as "light" | "dark") || "light";
-  });
+  const { theme, setTheme } = useTheme();
 
   const userName = localStorage.getItem("user_name") || "Ismail Alahyane";
-
-  useEffect(() => {
-    document.documentElement.setAttribute("data-theme", theme);
-    localStorage.setItem("theme", theme);
-  }, [theme]);
 
   const toggleTheme = (newTheme: "light" | "dark") => {
     setTheme(newTheme);
@@ -67,7 +60,7 @@ export default function Sidebar() {
             <NavLink
               key={item.path}
               to={item.path}
-              end={item.path === "/"}
+              end={item.path === "/dashboard"}
               className={({ isActive }) =>
                 isActive ? "nav-item active" : "nav-item"
               }

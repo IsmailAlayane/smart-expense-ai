@@ -27,9 +27,11 @@ import {
   getMe,
   getSavingsGoals,
   getTransactions,
+  getRecurring,
   getAnomalyFlags,
   type Transaction,
   type SavingsGoal,
+  type RecurringExpense,
 } from "../services/api";
 
 const CATEGORY_COLORS: Record<string, string> = {
@@ -52,6 +54,7 @@ export default function Dashboard() {
   const [declaredIncome, setDeclaredIncome] = useState(0);
   const [transactions, setTransactions] = useState<Transaction[]>([]);
   const [goals, setGoals] = useState<SavingsGoal[]>([]);
+  const [recurring, setRecurring] = useState<RecurringExpense[]>([]);
   const [anomaliesCount, setAnomaliesCount] = useState(0);
 
   useEffect(() => {
@@ -62,7 +65,10 @@ export default function Dashboard() {
           localStorage.setItem("user_name", res.data.name);
         }
         setInitialSavings(Number(res.data.initial_savings) || 0);
-        setDeclaredIncome(Number(res.data.monthly_income) || 0);
+        setDeclaredIncome(
+          (Number(res.data.monthly_income) || 0) +
+            (Number(res.data.other_income) || 0)
+        );
       })
       .catch(() => undefined);
 
@@ -72,25 +78,43 @@ export default function Dashboard() {
       })
       .catch(() => undefined);
 
-    Promise.all([getTransactions(), getSavingsGoals()])
-      .then(([txRes, goalsRes]) => {
+    Promise.all([getTransactions(), getSavingsGoals(), getRecurring()])
+      .then(([txRes, goalsRes, recRes]) => {
         setTransactions(txRes.data);
         setGoals(goalsRes.data);
+        setRecurring(recRes.data);
       })
       .catch(() => undefined);
   }, []);
 
-  // Calculs financiers réels et stricts
-  const expensesTotal = transactions
+  // Calculs financiers réels du mois (avec déduction des factures fixes sans double comptage)
+  const currentPeriod = new Date().toISOString().slice(0, 7);
+  const activePeriod = transactions.some((t) => t.date.startsWith(currentPeriod))
+    ? currentPeriod
+    : transactions[0]?.date.slice(0, 7) || currentPeriod;
+
+  const periodTxs = transactions.filter((t) => t.date.startsWith(activePeriod));
+
+  const expensesTxTotal = periodTxs
     .filter((t) => t.type === "expense")
     .reduce((sum, t) => sum + Number(t.amount), 0);
 
-  const incomeTxTotal = transactions
+  const incomeTxTotal = periodTxs
     .filter((t) => t.type === "income")
     .reduce((sum, t) => sum + Number(t.amount), 0);
 
-  // Vérifier si une transaction de salaire existe déjà pour ne pas la doubler
-  const hasSalaryTransaction = transactions.some(
+  const confirmedRecurringIds = new Set(
+    periodTxs
+      .filter((t) => t.type === "expense" && t.recurring_expense_id != null)
+      .map((t) => t.recurring_expense_id as number)
+  );
+
+  const unpaidFixedCharges = recurring
+    .filter((r) => r.status === "active" && !confirmedRecurringIds.has(r.id))
+    .reduce((sum, r) => sum + Number(r.amount), 0);
+
+  // Vérifier si une transaction de salaire existe déjà ce mois-ci pour ne pas la doubler
+  const hasSalaryTransaction = periodTxs.some(
     (t) =>
       t.type === "income" &&
       (t.category === "Emploi" ||
@@ -101,22 +125,25 @@ export default function Dashboard() {
   // Revenus du mois = Salaire mensuel déclaré (si non encore saisi en transaction) + rentrées d'argent saisies
   const baseSalary = hasSalaryTransaction ? 0 : declaredIncome;
   const displayIncome = baseSalary + incomeTxTotal;
-  const displayExpenses = expensesTotal;
-  
-  // Solde net = Épargne initiale + Revenus du mois - Dépenses du mois
+  const displayExpenses = expensesTxTotal + unpaidFixedCharges;
+
+  // Solde net = Épargne initiale + Revenus du mois - Dépenses du mois (incluant factures fixes)
   const displayBalance = initialSavings + displayIncome - displayExpenses;
-  
+
   // Total réellement épargné sur les objectifs
   const displaySavings = goals.reduce((acc, g) => acc + Number(g.currentAmount), 0);
 
-  // Donut chart des catégories réelles
+  // Donut chart des catégories réelles (+ factures fixes prévues non encore payées)
   const categoryMap: Record<string, number> = {};
-  transactions
+  periodTxs
     .filter((t) => t.type === "expense")
     .forEach((t) => {
       const cat = t.category || "Autre";
       categoryMap[cat] = (categoryMap[cat] || 0) + Number(t.amount);
     });
+  if (unpaidFixedCharges > 0) {
+    categoryMap["Factures"] = (categoryMap["Factures"] || 0) + unpaidFixedCharges;
+  }
 
   const pieData = Object.entries(categoryMap).map(([name, value]) => ({
     name,
@@ -211,7 +238,13 @@ export default function Dashboard() {
             </div>
             <div className="stat-value">
               {displayExpenses.toLocaleString("fr-FR")} DH
-              {displayExpenses > 0 && <span className="stat-change down">-</span>}
+              {unpaidFixedCharges > 0 ? (
+                <span className="stat-change down" title={`Inclut ${unpaidFixedCharges.toLocaleString("fr-FR")} DH de factures fixes`}>
+                  dont {Math.round(unpaidFixedCharges).toLocaleString("fr-FR")} fixes
+                </span>
+              ) : (
+                displayExpenses > 0 && <span className="stat-change down">-</span>
+              )}
             </div>
           </div>
 

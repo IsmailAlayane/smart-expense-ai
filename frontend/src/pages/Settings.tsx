@@ -3,8 +3,10 @@ import { Database, Check, Sun, Moon, Upload } from "lucide-react";
 import Sidebar from "../components/Sidebar";
 import Header from "../components/Header";
 import { getMe, updateProfile, apiErrorMessage } from "../services/api";
+import { useTheme } from "../context/ThemeContext";
 
 export default function Settings() {
+  const { theme, setTheme } = useTheme();
   const [activeTab, setActiveTab] = useState<"profile" | "preferences" | "notifications" | "data">("profile");
   const [savedMessage, setSavedMessage] = useState("");
   const [error, setError] = useState("");
@@ -15,8 +17,12 @@ export default function Settings() {
     currency: "MAD",
     monthlyIncome: "8000",
     initialSavings: "10000",
-    theme: (localStorage.getItem("theme") as "light" | "dark") || "light",
+    theme,
   });
+
+  useEffect(() => {
+    setForm((prev) => ({ ...prev, theme }));
+  }, [theme]);
 
   useEffect(() => {
     getMe()
@@ -34,9 +40,8 @@ export default function Settings() {
   }, []);
 
   const handleThemeChange = (newTheme: "light" | "dark") => {
+    setTheme(newTheme);
     setForm((f) => ({ ...f, theme: newTheme }));
-    document.documentElement.setAttribute("data-theme", newTheme);
-    localStorage.setItem("theme", newTheme);
   };
 
   const handleSave = async (e: React.FormEvent) => {

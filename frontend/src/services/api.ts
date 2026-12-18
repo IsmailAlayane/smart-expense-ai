@@ -68,6 +68,7 @@ interface ApiTransaction {
   description: string | null;
   transaction_type: "income" | "expense";
   transaction_date: string;
+  recurring_expense_id?: number | null;
 }
 
 interface ApiBudget {
@@ -94,6 +95,7 @@ export interface Transaction {
   description: string;
   date: string;
   type: "income" | "expense";
+  recurring_expense_id?: number | null;
 }
 
 export interface Budget {
@@ -132,6 +134,7 @@ function toTransaction(raw: ApiTransaction): Transaction {
     description: raw.description ?? "",
     date: String(raw.transaction_date).slice(0, 10),
     type: raw.transaction_type,
+    recurring_expense_id: raw.recurring_expense_id ?? null,
   };
 }
 

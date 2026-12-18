@@ -60,11 +60,11 @@ def build_financial_context(db: Session, user: User) -> dict:
             (t.description and "salair" in t.description.lower())
         )
         for t in txs
+        if t.transaction_date.strftime("%Y-%m") == current_period
     )
-    declared_salary = Decimal(str(user.monthly_income or 0))
+    declared_salary = Decimal(str(user.monthly_income or 0)) + Decimal(str(user.other_income or 0))
     base_salary = Decimal("0") if has_salary_tx else declared_salary
     effective_income = base_salary + current_month_incomes
-    effective_balance = effective_income - current_month_expenses
 
     # 2. Prévision ML (Section 8 du rapport)
     history_months = [
@@ -72,7 +72,10 @@ def build_financial_context(db: Session, user: User) -> dict:
         for p, amt in monthly_history.items()
         if p < current_period
     ]
-    forecast = forecast_from_history(history_months, declared_variable=float(current_month_expenses or 2500))
+    forecast = forecast_from_history(
+        history_months,
+        declared_variable=float(user.declared_variable_spend or 0),
+    )
 
     # 3. Objectifs d'épargne
     goals = (
@@ -97,22 +100,35 @@ def build_financial_context(db: Session, user: User) -> dict:
             "deadline": g.deadline.strftime("%Y-%m-%d") if g.deadline else "Non définie",
         })
 
-    # 4. Charges fixes récurrentes
+    # 4. Charges fixes récurrentes (en évitant le double comptage avec celles déjà confirmées ce mois-ci)
     recurring = (
         db.query(RecurringExpense)
         .filter(RecurringExpense.user_id == user.id, RecurringExpense.status == "active")
         .all()
     )
     fixed_charges = sum((Decimal(str(r.amount)) for r in recurring), Decimal("0"))
+    confirmed_recurring_ids = {
+        t.recurring_expense_id
+        for t in txs
+        if t.transaction_type == "expense"
+        and t.transaction_date.strftime("%Y-%m") == current_period
+        and t.recurring_expense_id is not None
+    }
+    unpaid_fixed_charges = sum(
+        (Decimal(str(r.amount)) for r in recurring if r.id not in confirmed_recurring_ids),
+        Decimal("0"),
+    )
+    effective_expenses = current_month_expenses + unpaid_fixed_charges
+    effective_balance = Decimal(str(user.initial_savings or 0)) + effective_income - effective_expenses
 
     # Calcul du plan pour le 1er objectif si disponible
     if goals:
         primary_goal = goals[0]
-        income_val = user.monthly_income if user.monthly_income > 0 else (current_month_incomes or Decimal("8000"))
+        income_val = declared_salary if declared_salary > 0 else current_month_incomes
         first_goal_plan = build_savings_plan(
             income=income_val,
             fixed_charges=fixed_charges,
-            variable_spend=forecast.get("predicted_total", 2500),
+            variable_spend=forecast.get("predicted_total", 0),
             current_savings=primary_goal.current_amount or Decimal("0"),
             target_price=primary_goal.target_amount,
             desired_months=18,
@@ -140,8 +156,11 @@ def build_financial_context(db: Session, user: User) -> dict:
         "declared_salary": float(declared_salary),
         "tx_incomes_only": float(current_month_incomes),
         "current_month_incomes": float(effective_income),
-        "current_month_expenses": float(current_month_expenses),
+        "current_month_expenses": float(effective_expenses),
+        "tx_expenses_only": float(current_month_expenses),
+        "unpaid_fixed_charges": float(unpaid_fixed_charges),
         "net_balance": float(effective_balance),
+        "initial_savings": float(user.initial_savings or 0),
         "total_goals_savings": float(total_goals_savings),
         "fixed_charges": float(fixed_charges),
         "categories_breakdown": {
@@ -190,10 +209,23 @@ def construct_system_prompt(ctx: dict) -> str:
             f"- Scénario délai étendu ({p.get('longer_months')} mois) : {p.get('stretch_monthly_savings')} {curr}/mois"
         )
 
-    forecast_info = (
-        f"Prévision ML pour le mois prochain ({ctx['forecast']['label']}) : "
-        f"{ctx['forecast']['predicted_total']:,.0f} {curr} (Incertitude : {ctx['forecast']['confidence']})."
-    )
+    conf_map = {
+        "low": "Confiance faible (données insuffisantes)",
+        "medium": "Confiance moyenne",
+        "high": "Confiance élevée",
+    }
+    conf_label = conf_map.get(str(ctx["forecast"]["confidence"]).lower(), str(ctx["forecast"]["confidence"]))
+
+    if not ctx["has_transactions"] and ctx["forecast"]["predicted_total"] <= 0:
+        forecast_info = (
+            "Aucune prévision ML disponible pour le moment (historique vide : 0 transaction et "
+            "aucune dépense variable déclarée). N'invente aucun montant et ne cite pas de moyenne sectorielle."
+        )
+    else:
+        forecast_info = (
+            f"Prévision ML pour le mois prochain ({ctx['forecast']['label']}) : "
+            f"{ctx['forecast']['predicted_total']:,.0f} {curr} ({conf_label})."
+        )
 
     return f"""Tu es l'assistant financier personnel d'élite de l'application Smart Expense AI pour {ctx['user_name']}.
 Ton rôle est d'analyser, d'expliquer les prévisions de dépenses issues du Machine Learning, d'alerter sur d'éventuelles anomalies et de conseiller sur les plans d'épargne.
@@ -203,15 +235,16 @@ RÈGLES D'OR DE COMPORTEMENT :
 2. DEVISE : Utilise systématiquement la devise {curr} (ou DH).
 3. TON : Pédagogique, encourageant, empathique, clair et structuré.
 4. FORMAT : Utilise le format Markdown avec des puces claires (•), des chiffres en gras, et conclus par un conseil pertinent (💡 Conseil :).
-5. SI NOUVEAU COMPTE OU HISTORIQUE VIDE : Si l'utilisateur a 0 transaction ou aucun objectif, explique-lui chaleureusement comment démarrer (ajouter sa première dépense, créer un objectif d'épargne dans l'onglet Objectifs).
-6. TRANSPARENCE ML : Ne présente jamais une estimation comme une certitude absolue. Explique que les modèles ML affinent leurs prédictions au fil des mois d'historique.
+5. SI NOUVEAU COMPTE OU HISTORIQUE VIDE : Si l'utilisateur a 0 transaction ou aucun objectif, dis-lui honnêtement qu'il n'y a pas encore assez d'historique pour prévoir, et explique-lui chaleureusement comment démarrer (ajouter sa première dépense dans Transactions, déclarer ses factures fixes dans Factures fixes, ou créer un objectif dans Objectifs).
+6. TRANSPARENCE ML : Ne présente jamais une estimation comme une certitude absolue. N'invente jamais de "moyennes sectorielles" ou de chiffres externes. Explique que les modèles ML affinent leurs prédictions au fil des mois d'historique.
 
 DONNÉES FINANCIÈRES RÉELLES DE L'UTILISATEUR ({ctx['current_period']}) :
 • Utilisateur : {ctx['user_name']}
+• Nombre de transactions enregistrées : {ctx['total_transactions_count']}
 • Solde net actuel ce mois-ci : {ctx['net_balance']:,.0f} {curr}
 • Revenus constatés ce mois-ci : +{ctx['current_month_incomes']:,.0f} {curr}
-• Dépenses constatées ce mois-ci : -{ctx['current_month_expenses']:,.0f} {curr}
-• Charges fixes mensuelles déclarées : {ctx['fixed_charges']:,.0f} {curr}
+• Dépenses constatées ce mois-ci (incluant factures fixes non encore payées) : -{ctx['current_month_expenses']:,.0f} {curr}
+• Factures fixes mensuelles déclarées : {ctx['fixed_charges']:,.0f} {curr} (dont {ctx['unpaid_fixed_charges']:,.0f} {curr} restant à payer ce mois-ci)
 • Top catégories de dépenses ce mois : {cats_str}
 • {forecast_info}
 • Objectifs d'épargne en cours :
